@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Original Marri's | Wood-fired pizza in Santa Ana, CA</title>
+<meta name="description" content="Original Marri's: wood-fired pizza made by hand in Santa Ana, CA. See the menu, build your pie, and call (949) 209-9923 to order.">
+<meta name="theme-color" content="#1b1512">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cpath%20d='M32%206%2058%2052Q32%2064%206%2052Z'%20fill='%23f6c33b'%20stroke='%23d7261e'%20stroke-width='5'/%3E%3Ccircle%20cx='32'%20cy='30'%20r='5'%20fill='%23d7261e'/%3E%3Ccircle%20cx='24'%20cy='44'%20r='5'%20fill='%23d7261e'/%3E%3Ccircle%20cx='40'%20cy='45'%20r='5'%20fill='%23d7261e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#d7261e; --yel:#f6c33b; --cream:#f6efe2; --char:#1b1512; --ink:#231a15; --basil:#1f7a3a; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Inter,system-ui,sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  a { color:inherit; }
+  img, video { display:block; max-width:100%; }
+  .mono { font-family:'Space Mono',monospace; text-transform:uppercase; letter-spacing:1.5px; font-size:13px; }
+  .disp { font-family:Archivo,sans-serif; font-weight:900; font-stretch:125%; text-transform:uppercase; line-height:.92; letter-spacing:-1px; margin:0; }
+  .x3d { --ex:#8f8574; text-shadow:1px 1px 0 var(--ex),2px 2px 0 var(--ex),3px 3px 0 var(--ex),4px 4px 0 var(--ex),5px 5px 0 var(--ex),6px 6px 0 var(--ex),7px 7px 0 var(--ex),8px 8px 0 var(--ex),14px 18px 28px rgba(0,0,0,.45); }
+  .x3d.y { --ex:#9a6a07; color:var(--yel); }
+  .x3d.r { --ex:#6e0d08; color:var(--red); }
+  .x3d.w { --ex:#9b9182; color:#fff; }
+  .banner { position:relative; z-index:60; background:var(--yel); color:var(--char); text-align:center; font-weight:700; font-size:14px; padding:8px 14px; }
+  header { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px clamp(16px,3vw,36px); background:var(--char); color:#fff; border-bottom:3px solid var(--red); }
+  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; font-family:Archivo,sans-serif; font-weight:900; font-stretch:115%; font-size:19px; text-transform:uppercase; letter-spacing:.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .logo svg { width:30px; height:30px; flex:none; }
+  nav { display:flex; align-items:center; gap:22px; }
+  nav a { text-decoration:none; color:#e9dfd0; }
+  nav a:hover { color:var(--yel); }
+  .pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:14px 24px; border-radius:40px; font-weight:800; text-decoration:none; font-size:16px; border:2.5px solid currentColor; background:transparent; color:inherit; cursor:pointer; font-family:inherit; transition:transform .18s, box-shadow .18s; }
+  .pill:hover { transform:translate(-2px,-2px); box-shadow:4px 4px 0 currentColor; }
+  .pill.red { background:var(--red); border-color:var(--red); color:#fff; }
+  .pill.yel { background:var(--yel); border-color:var(--yel); color:var(--char); }
+  nav .pill { padding:8px 16px; font-size:14px; }
+  .hero { position:relative; min-height:calc(100svh - 58px); display:flex; align-items:flex-end; padding:clamp(90px,12vw,150px) clamp(18px,5vw,70px) clamp(50px,7vw,90px); color:#fff; overflow:hidden; background:#120c08; }
+  .hero video, .hero .poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.08); }
+  .hero::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(18,12,8,.3),rgba(18,12,8,.12) 38%,rgba(18,12,8,.9)); }
+  .hero-in { position:relative; z-index:2; max-width:1200px; width:100%; }
+  .hero h1 { font-size:clamp(38px,10.2vw,150px); perspective:900px; }
+  .hero h1 .wd { display:inline-block; white-space:nowrap; }
+  .hero h1 .ln { display:block; }
+  .hero h1 .ch { display:inline-block; transform-origin:50% 100%; animation:drop .9s cubic-bezier(.2,.9,.25,1.25) both; }
+  @keyframes drop { from { opacity:0; transform:translateY(-60px) rotateX(80deg); } to { opacity:1; transform:none; } }
+  .hero p.lead { max-width:560px; font-size:clamp(16px,1.6vw,20px); color:#f1e6d6; margin:26px 0; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; }
+  .hero .kick { color:var(--yel); margin-bottom:18px; display:flex; align-items:center; gap:12px; }
+  .hero .kick::before { content:''; width:36px; height:2px; background:var(--yel); }
+  .rating-chip { margin-top:22px; color:#f1e6d6; }
+  .rating-chip b { color:var(--yel); }
+  .sticker { position:absolute; z-index:3; right:clamp(16px,5vw,70px); top:clamp(24px,6vw,70px); width:clamp(104px,13vw,170px); aspect-ratio:1; border-radius:50%; background:var(--red); color:#fff; display:grid; place-items:center; box-shadow:0 12px 30px rgba(0,0,0,.4); }
+  .sticker svg { position:absolute; inset:0; width:100%; height:100%; animation:spin 14s linear infinite; }
+  .sticker .mid { width:42%; aspect-ratio:1; border-radius:50%; background:var(--yel); display:grid; place-items:center; font:900 clamp(16px,2.1vw,26px) Archivo,sans-serif; color:var(--red); }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .mq { position:relative; z-index:4; overflow:hidden; margin-top:-40px; padding:22px 0; }
+  .marquee { background:var(--yel); color:var(--char); border-block:3px solid var(--char); transform:rotate(-1.6deg) scale(1.04); overflow:hidden; white-space:nowrap; }
+  .marquee .track { display:inline-flex; gap:34px; padding:14px 0; animation:slide 26s linear infinite; font-family:Archivo,sans-serif; font-weight:900; font-stretch:120%; font-size:clamp(18px,2.2vw,28px); text-transform:uppercase; }
+  .marquee .track span::after { content:'\2605'; margin-left:34px; color:var(--red); }
+  @keyframes slide { to { transform:translateX(-50%); } }
+  section { position:relative; padding:clamp(80px,10vw,140px) clamp(18px,5vw,70px); }
+  .wrap { max-width:1200px; margin:0 auto; }
+  .about .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(30px,6vw,90px); align-items:center; }
+  .frame { position:relative; }
+  .frame .ph { border:6px solid var(--char); border-radius:22px; overflow:hidden; box-shadow:14px 14px 0 var(--red); aspect-ratio:4/5; }
+  .frame .ph img { width:100%; height:100%; object-fit:cover; transform:scale(1.12); }
+  .frame canvas.pz { position:absolute; right:-14%; bottom:-16%; width:70%; aspect-ratio:1; pointer-events:none; }
+  .dot { position:absolute; border-radius:50%; display:grid; place-items:center; box-shadow:0 8px 18px rgba(0,0,0,.25); }
+  .dot.basil { left:-26px; top:12%; width:64px; height:64px; background:var(--basil); }
+  .dot.tom { left:18%; top:-28px; width:54px; height:54px; background:var(--red); border:5px solid #f08a6f; }
+  .about h2 { font-size:clamp(44px,6.4vw,96px); color:var(--char); }
+  .about h2 .r { color:var(--red); }
+  .about p { font-size:17px; color:#4b3f37; max-width:520px; }
+  .tags { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .tags span { padding:8px 16px; border:2px solid var(--char); border-radius:30px; font-family:'Space Mono',monospace; font-size:13px; text-transform:uppercase; }
+  .tags span:first-child { background:var(--yel); }
+  .menu { background:var(--red); color:#fff; overflow:hidden; }
+  .menu::before { content:''; position:absolute; inset:0; opacity:.13; background:repeating-conic-gradient(#fff 0 25%,transparent 0 50%) 0 0/56px 56px; }
+  .menu .wrap { position:relative; }
+  .menu h2 { font-size:clamp(38px,6.6vw,100px); }
+  .menu .x3d.w { --ex:#7a120c; } .menu .x3d.y { --ex:#7a4a00; }
+  .tabs { display:flex; flex-wrap:wrap; gap:10px; margin:34px 0 30px; }
+  .tabs button { padding:10px 20px; border-radius:30px; border:2.5px solid #fff; background:none; color:#fff; font:700 15px 'Space Mono',monospace; text-transform:uppercase; cursor:pointer; }
+  .tabs button[aria-selected="true"] { background:var(--yel); border-color:var(--yel); color:var(--char); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:26px; perspective:1200px; }
+  .card { position:relative; background:var(--cream); color:var(--char); border-radius:16px; padding:22px 20px 20px; border:3px solid var(--char); box-shadow:8px 8px 0 var(--char); transition:transform .25s; animation:cardIn .6s cubic-bezier(.2,.9,.25,1.2) both; }
+  .card:nth-child(2n) { rotate:1.2deg; } .card:nth-child(3n) { rotate:-1.4deg; }
+  .card:hover { transform:translateY(-6px); }
+  .card .n { font:700 13px 'Space Mono',monospace; color:var(--red); }
+  .card h3 { font-family:Archivo,sans-serif; font-weight:900; font-stretch:115%; text-transform:uppercase; font-size:22px; line-height:1.05; margin:8px 0 10px; padding-right:40px; }
+  .card p { margin:0; font-size:15px; color:#5c5048; }
+  .card .price { position:absolute; right:-12px; top:-14px; min-width:60px; height:60px; padding:0 6px; border-radius:50%; background:var(--yel); border:3px solid var(--char); display:grid; place-items:center; font:900 17px Archivo,sans-serif; rotate:8deg; }
+  .card .price:empty { display:none; }
+  .card:nth-child(1) { animation-delay:.02s } .card:nth-child(2) { animation-delay:.08s } .card:nth-child(3) { animation-delay:.14s } .card:nth-child(4) { animation-delay:.2s } .card:nth-child(5) { animation-delay:.26s }
+  @keyframes cardIn { from { opacity:0; transform:translateY(40px) rotateX(-35deg); } }
+  .note { margin:26px 0 0; color:#ffe1d6; }
+  .build { background:var(--char); color:#fff; }
+  .build .wrap { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:clamp(20px,5vw,70px); align-items:center; }
+  .build canvas { width:100%; aspect-ratio:1; display:block; cursor:grab; touch-action:pan-y; }
+  .build h2 { font-size:clamp(40px,5.6vw,84px); }
+  .tops { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:24px 0; }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:13px 15px; border-radius:14px; background:rgba(255,255,255,.06); border:2px solid rgba(255,255,255,.14); color:#fff; font:600 15px Inter,sans-serif; cursor:pointer; text-align:left; transition:transform .15s, border-color .15s, background .15s; }
+  .top:hover { transform:translateY(-2px); }
+  .top[aria-pressed="true"] { border-color:var(--yel); background:rgba(246,195,59,.14); }
+  .top i { width:14px; height:14px; border-radius:50%; display:inline-block; margin-right:10px; vertical-align:-2px; box-shadow:0 0 0 2px rgba(255,255,255,.3); }
+  .top small { color:#bfb3a5; font-family:'Space Mono',monospace; }
+  .sizes { display:flex; gap:8px; margin-top:14px; }
+  .sizes button { padding:8px 16px; border-radius:20px; border:2px solid rgba(255,255,255,.25); background:none; color:#fff; font:700 14px 'Space Mono',monospace; cursor:pointer; }
+  .sizes button[aria-pressed="true"] { background:#fff; color:var(--char); }
+  .total { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+  .total .price { font:900 54px Archivo,sans-serif; font-stretch:110%; color:var(--yel); line-height:1; }
+  .hintline { color:#bfb3a5; margin-top:14px; }
+  .strip { background:var(--cream); padding:clamp(70px,9vw,120px) 0; overflow:hidden; }
+  .strip .row { display:flex; gap:clamp(14px,2vw,26px); justify-content:center; will-change:transform; }
+  .strip figure { margin:0; flex:0 0 clamp(200px,24vw,340px); background:#fff; padding:12px 12px 44px; border:2px solid var(--char); box-shadow:8px 8px 0 var(--char); }
+  .strip figure:nth-child(odd) { rotate:-3deg; } .strip figure:nth-child(even) { rotate:2.5deg; translate:0 26px; }
+  .strip img { width:100%; aspect-ratio:1; object-fit:cover; }
+  .reviews { padding-top:20px; }
+  .score { display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:10px; }
+  .score .big { font-size:clamp(96px,14vw,200px); }
+  .score .stars { color:var(--red); font-size:30px; letter-spacing:4px; }
+  .notes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:30px; margin-top:44px; }
+  .pad { position:relative; padding:46px 26px 22px; border:2px solid var(--char); box-shadow:8px 8px 0 var(--char); background:#fff; }
+  .pad::before { content:''; position:absolute; left:16px; right:16px; top:14px; height:12px; background:radial-gradient(circle,var(--char) 3.5px,transparent 4.5px) 0 0/22px 12px repeat-x; }
+  .pad:nth-child(1) { background:var(--yel); rotate:-2deg; } .pad:nth-child(2) { rotate:1.5deg; translate:0 18px; } .pad:nth-child(3) { background:#dce6ff; rotate:-1deg; }
+  .pad p { margin:0 0 16px; font-size:17px; }
+  .pad small { display:flex; justify-content:space-between; gap:10px; border-top:1.5px solid rgba(0,0,0,.25); padding-top:10px; }
+  .visit { background:var(--basil); color:#fff; }
+  .visit .wrap { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(30px,6vw,90px); align-items:start; }
+  .visit h2 { font-size:clamp(46px,7vw,110px); }
+  .visit .x3d.w { --ex:#0d4220; } .visit .x3d.y { --ex:#6b4a00; }
+  .hours { width:100%; border-collapse:collapse; font-family:'Space Mono',monospace; font-size:14px; }
+  .hours td { padding:10px 0; border-bottom:1.5px dashed rgba(255,255,255,.35); text-transform:uppercase; }
+  .hours td:last-child { text-align:right; }
+  .hours tr.today td { color:var(--yel); font-weight:700; }
+  .addr { font-size:18px; margin:22px 0; }
+  footer { background:var(--char); color:#cdbfae; padding:60px clamp(18px,5vw,70px) 120px; overflow:hidden; }
+  footer .word { font-family:Archivo,sans-serif; font-weight:900; font-stretch:125%; text-transform:uppercase; font-size:clamp(40px,9vw,140px); line-height:.9; color:var(--red); overflow-wrap:anywhere; }
+  footer p { margin:22px 0 0; font-size:14px; }
+  .rv { opacity:0; transform:translateY(50px); transition:opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+  .rv.in { opacity:1; transform:none; }
+  .callbar { display:none; }
+  @media (max-width:860px) {
+    nav a:not(.pill), nav .pill { display:none; }
+    .about .wrap, .build .wrap, .visit .wrap, .notes { grid-template-columns:minmax(0,1fr); }
+    .frame { margin:0 20px 60px 10px; }
+    .frame canvas.pz { right:-18px; width:64%; }
+    .tops { grid-template-columns:minmax(0,1fr); }
+    .strip .row { justify-content:flex-start; }
+    .sticker { top:16px; right:14px; }
+    .callbar { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:70; gap:10px; }
+    .callbar a { flex:1; }
+    .callbar .pill:not(.red) { background:var(--char); color:#fff; border-color:var(--char); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .rv { opacity:1; transform:none; transition:none; }
+    .hero h1 .ch, .card, .marquee .track, .sticker svg { animation:none; }
+    .hero video { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="banner">Free preview made for Original Marri's by Beverly Web Studio. Not live yet.</div>
+<header>
+  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 58 52Q32 64 6 52Z" fill="#f6c33b" stroke="#d7261e" stroke-width="5" stroke-linejoin="round"/><circle cx="32" cy="30" r="5" fill="#d7261e"/><circle cx="24" cy="44" r="5" fill="#d7261e"/><circle cx="40" cy="45" r="5" fill="#d7261e"/></svg>Original Marri's</a>
+  <nav class="mono" aria-label="Main"><a href="#menu">Menu</a><a href="#build">Build a pie</a><a href="#visit">Visit</a><a class="pill yel" href="tel:+19492099923">Call (949) 209-9923</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <img class="poster" src="video/hero.jpg" alt="">
+    <video autoplay muted loop playsinline preload="auto" poster="video/hero.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
+    <div class="sticker" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text fill="#fff" font-family="Space Mono, monospace" font-size="16" font-weight="700"><textPath href="#circ" textLength="462" lengthAdjust="spacing">MADE TO ORDER · HOT &amp; FRESH · CALL AHEAD · </textPath></text></svg>
+      <div class="mid">★</div>
+    </div>
+    <div class="hero-in">
+      <div class="kick mono">Pizza · Santa Ana, CA</div>
+      <h1 class="disp" id="h1"><span class="ln x3d w">Hot, fresh</span><span class="ln x3d y">Pizza.</span></h1>
+      <p class="lead">Fresh pizza made to order in Santa Ana. Call ahead and it's hot and ready when you get here.</p>
+      <div class="btns">
+        <a class="pill red" href="https://www.google.com/maps/search/?api=1&amp;query=Original%20Marri's%20201%20E%204th%20St%2C%20Santa%20Ana%2C%20CA%2092701" target="_blank" rel="noopener">Get directions</a>
+        <a class="pill" href="#menu">See the menu ↓</a>
+      </div>
+      
+    </div>
+  </section>
+  <div class="mq" aria-hidden="true"><div class="marquee"><div class="track"><span>Margherita</span><span>Pepperoni Cup</span><span>Funghi</span><span>Diavola</span><span>Garden</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Margherita</span><span>Pepperoni Cup</span><span>Funghi</span><span>Diavola</span><span>Garden</span><span>Hot &amp; fresh</span><span>Made to order</span></div></div></div>
+
+  <section class="about">
+    <div class="wrap">
+      <div class="frame rv">
+        <div class="ph"><img src="img/photo-1.jpg" alt="Pizza coming out of a brick oven" data-speed="-0.06"></div>
+        <canvas class="pz" id="pz-about" aria-hidden="true"></canvas>
+        <div class="dot basil" data-speed="0.12" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2C6 7 6 15 12 22c6-7 6-15 0-20z" fill="#5fc46b"/><path d="M12 4v17" stroke="#1f7a3a" stroke-width="1.5"/></svg></div>
+        <div class="dot tom" data-speed="0.2" aria-hidden="true"></div>
+      </div>
+      <div>
+        <div class="mono rv" style="color:var(--red)">The kitchen</div>
+        <h2 class="disp rv">Hot pies.<br><span class="r">Good people.</span></h2>
+        <p class="rv">Original Marri's makes pizza to order in Santa Ana, CA. Call ahead and it's ready when you get here.</p>
+        <div class="tags rv"><span>Made to order</span><span>Call ahead</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="mono rv" style="color:var(--yel)">The menu</div>
+      <h2 class="disp rv"><span class="x3d w">What's coming</span><br><span class="x3d y">out of the oven</span></h2>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="cards" id="cards"></div>
+      <p class="note mono">Sample menu and photos: we'll put your real menu, prices and photos here.</p>
+    </div>
+  </section>
+
+  <section class="build" id="build">
+    <div class="wrap">
+      <canvas id="pz-build" role="img" aria-label="3D pizza. Drag to spin it."></canvas>
+      <div>
+        <div class="mono" style="color:var(--yel)">Play with your food</div>
+        <h2 class="disp"><span class="x3d w">Build</span> <span class="x3d y">your pie.</span></h2>
+        <div class="sizes" role="group" aria-label="Size"><button type="button" data-size="12" aria-pressed="false">12"</button><button type="button" data-size="14" aria-pressed="true">14"</button><button type="button" data-size="18" aria-pressed="false">18"</button></div>
+        <div class="tops" id="tops"></div>
+        <div class="total"><div><div class="mono" style="color:#bfb3a5">Your pizza</div><div class="price" id="price">$0</div></div><a class="pill yel" href="tel:+19492099923">Call to order</a></div>
+        <div class="hintline mono">Tap a topping. Drag the pizza.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="row"><figure><img src="img/photo-2.jpg" alt="Pizza baking next to the flames" loading="lazy"></figure><figure><img src="img/photo-3.jpg" alt="Wood fire with pizzas" loading="lazy"></figure><figure><img src="img/photo-4.jpg" alt="Fresh pizza on a peel" loading="lazy"></figure><figure><img src="img/photo-5.jpg" alt="Pizzas in the oven" loading="lazy"></figure></div></div>
+
+  
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div>
+        <div class="mono" style="color:var(--yel)">Come hungry</div>
+        <h2 class="disp"><span class="x3d w">Hot out</span><br><span class="x3d y">the oven.</span></h2>
+        <p class="addr">201 E 4th St, Santa Ana, CA 92701</p>
+        <div class="btns"><a class="pill yel" href="tel:+19492099923">Call (949) 209-9923</a><a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Original%20Marri's%20201%20E%204th%20St%2C%20Santa%20Ana%2C%20CA%2092701" target="_blank" rel="noopener">Get directions</a></div>
+      </div>
+      
+    </div>
+  </section>
+</main>
+<footer><div class="word">Original Marri's</div><p>© 2026 Original Marri's · 201 E 4th St, Santa Ana, CA 92701 · Website by Beverly Web Studio</p></footer>
+<div class="callbar"><a class="pill red" href="tel:+19492099923">Call to order</a><a class="pill" href="#menu">Menu</a></div>
+
+<script type="application/json" id="menu-data">[{"name":"Pizzas","items":[{"name":"Margherita","price":"$15","desc":"San Marzano tomato, fresh mozzarella, basil, olive oil"},{"name":"Pepperoni Cup","price":"$17","desc":"Cup-and-char pepperoni, mozzarella, hot honey"},{"name":"Funghi","price":"$17","desc":"Roasted mushrooms, garlic, thyme, fontina"},{"name":"Diavola","price":"$18","desc":"Spicy salami, chili, black olives, oregano"},{"name":"Garden","price":"$16","desc":"Peppers, red onion, olives, basil"}]},{"name":"Starters","items":[{"name":"Garlic Knots","price":"$7","desc":"Six knots, garlic butter, parmesan"},{"name":"Burrata","price":"$12","desc":"Cherry tomatoes, basil, warm bread"},{"name":"Caesar Salad","price":"$10","desc":"Romaine, croutons, shaved parmesan"}]},{"name":"Drinks","items":[{"name":"Italian Soda","price":"$4","desc":"Blood orange or lemon"},{"name":"Fountain Drinks","price":"$3","desc":"Free refills"}]}]</script>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var h1 = document.getElementById('h1'), k = 0;
+  Array.prototype.forEach.call(h1.querySelectorAll('.ln'), function (ln) {
+    ln.innerHTML = ln.textContent.split(' ').map(function (w) { return '<span class="wd">' + w.split('').map(function (c) { return '<span class="ch" style="animation-delay:' + (0.15 + (k++) * 0.045).toFixed(3) + 's">' + esc(c) + '</span>'; }).join('') + '</span>'; }).join(' ');
+  });
+  var menu = JSON.parse(document.getElementById('menu-data').textContent), tabs = document.getElementById('tabs'), cards = document.getElementById('cards');
+  function show(i) {
+    Array.prototype.forEach.call(tabs.children, function (b, j) { b.setAttribute('aria-selected', String(i === j)); });
+    cards.innerHTML = menu[i].items.map(function (it, j) { return '<article class="card"><span class="price">' + esc(it.price || '') + '</span><div class="n">No. ' + String(j + 1).padStart(2, '0') + '</div><h3>' + esc(it.name) + '</h3><p>' + esc(it.desc || '') + '</p></article>'; }).join('');
+  }
+  menu.forEach(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = c.name; b.onclick = function () { show(i); }; tabs.appendChild(b); });
+  if (menu.length) show(0);
+  var TOPS = [
+    { id: 'pepperoni', label: 'Pepperoni', price: 2.5, color: '#b3261e', on: true },
+    { id: 'mushroom', label: 'Mushrooms', price: 2, color: '#cdb89c', on: false },
+    { id: 'olive', label: 'Black olives', price: 1.5, color: '#111', on: false },
+    { id: 'pepper', label: 'Green peppers', price: 1.5, color: '#3f8f2f', on: false },
+    { id: 'basil', label: 'Fresh basil', price: 1, color: '#2f6b2a', on: true },
+    { id: 'onion', label: 'Red onion', price: 1, color: '#a8467a', on: false }
+  ];
+  var BASE = { 12: 14, 14: 17, 18: 22 }, size = 14, wrap = document.getElementById('tops'), price = document.getElementById('price');
+  window.pizzaTops = {};
+  function total() { var t = BASE[size]; TOPS.forEach(function (x) { if (x.on) t += x.price * (size === 18 ? 1.5 : 1); }); price.textContent = '$' + t.toFixed(2).replace(/\.00$/, ''); }
+  TOPS.forEach(function (x) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'top'; b.setAttribute('aria-pressed', String(x.on));
+    b.innerHTML = '<span><i style="background:' + x.color + '"></i>' + x.label + '</span><small>+$' + x.price.toFixed(2) + '</small>';
+    b.onclick = function () { x.on = !x.on; b.setAttribute('aria-pressed', String(x.on)); window.pizzaTops[x.id] = x.on; total(); document.dispatchEvent(new CustomEvent('toppings')); };
+    window.pizzaTops[x.id] = x.on; wrap.appendChild(b);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-size]'), function (b) { b.onclick = function () { size = +b.dataset.size; Array.prototype.forEach.call(document.querySelectorAll('[data-size]'), function (o) { o.setAttribute('aria-pressed', String(o === b)); }); total(); document.dispatchEvent(new CustomEvent('size', { detail: size })); }; });
+  total();
+  var rows = document.querySelectorAll('#hours tr'); if (rows.length === 7) rows[(new Date().getDay() + 6) % 7].className = 'today';
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+  Array.prototype.forEach.call(document.querySelectorAll('.rv'), function (el) { io.observe(el); });
+  var par = Array.prototype.slice.call(document.querySelectorAll('[data-speed]')), strip = document.querySelector('.strip .row'), mx = 0, my = 0;
+  addEventListener('pointermove', function (e) { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+  function tick() {
+    if (!reduce) {
+      par.forEach(function (el) { var r = el.parentNode.getBoundingClientRect(), c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = 'translate3d(0,' + (c * +el.dataset.speed).toFixed(1) + 'px,0)' + (el.tagName === 'IMG' ? ' scale(1.12)' : ''); });
+      if (strip) { var sr = strip.getBoundingClientRect(); strip.style.transform = 'translate3d(' + ((sr.top - innerHeight / 2) * 0.3).toFixed(1) + 'px,0,0)'; }
+      if (scrollY < innerHeight * 1.2) h1.style.transform = 'rotateX(' + (my * -10).toFixed(2) + 'deg) rotateY(' + (mx * 14).toFixed(2) + 'deg)';
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// A real 3D pizza (8 slices, textured crust and cheese, toppings that drop on). Used twice on the page.
+function mountPizza(canvas, { interactive = false, toppings = null } = {}) {
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { canvas.style.display = 'none'; return; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95; renderer.outputColorSpace = THREE.SRGBColorSpace;
+  const scene = new THREE.Scene();
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.35;
+  const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50); camera.position.set(0, 4.7, 4.3); camera.lookAt(0, -0.15, 0);
+  scene.add(new THREE.HemisphereLight(0xfff0dc, 0x2a160a, 0.8));
+  const key = new THREE.DirectionalLight(0xfff0de, 2.6); key.position.set(3, 6, 3); scene.add(key);
+  const rim = new THREE.DirectionalLight(0xffa25a, 1.4); rim.position.set(-4, 2, -4); scene.add(rim);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  function tex(draw, size = 512, srgb = true) { const c = document.createElement('canvas'); c.width = c.height = size; draw(c.getContext('2d'), size); const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; }
+  function blotch(g, n, s, colors, a0, a1, al) { for (let i = 0; i < n; i++) { g.globalAlpha = al * (0.4 + rnd() * 0.6); g.fillStyle = colors[(rnd() * colors.length) | 0]; g.beginPath(); g.ellipse(rnd() * s, rnd() * s, a0 + rnd() * (a1 - a0), a0 + rnd() * (a1 - a0), rnd() * 3, 0, 7); g.fill(); } g.globalAlpha = 1; }
+  const crustT = tex((g, s) => { g.fillStyle = '#d8a35d'; g.fillRect(0, 0, s, s); blotch(g, 900, s, ['#c98d45', '#e8bb75', '#b77a37'], 2, 12, .5); blotch(g, 90, s, ['#5a3416', '#3a200c', '#7a4a20'], 2, 10, .75); });
+  const cheeseT = tex((g, s) => { g.fillStyle = '#eebf5c'; g.fillRect(0, 0, s, s); blotch(g, 600, s, ['#f6d68a', '#e2a645', '#f9e2a0', '#e8b04f'], 4, 24, .6); blotch(g, 90, s, ['#b5341d', '#9c2a14'], 4, 14, .45); blotch(g, 260, s, ['#b8681f', '#8f4c14', '#d18a35', '#a65a1a'], 3, 13, .8); blotch(g, 120, s, ['#fff3cf'], 2, 6, .5); });
+  const bumpT = tex((g, s) => { g.fillStyle = '#808080'; g.fillRect(0, 0, s, s); blotch(g, 700, s, ['#bbbbbb', '#555555', '#dddddd'], 4, 20, .5); }, 512, false);
+  const sauceT = tex((g, s) => { g.fillStyle = '#a3260f'; g.fillRect(0, 0, s, s); blotch(g, 400, s, ['#c23a1c', '#7d1a08'], 3, 14, .5); });
+  const pepT = tex((g, s) => { const gr = g.createRadialGradient(s / 2, s / 2, s * .1, s / 2, s / 2, s / 2); gr.addColorStop(0, '#b62d1e'); gr.addColorStop(.85, '#8e1d12'); gr.addColorStop(1, '#4d0d06'); g.fillStyle = gr; g.fillRect(0, 0, s, s); blotch(g, 40, s, ['#f0b8a0', '#e39a80'], 3, 9, .7); }, 256);
+  pepT.wrapS = pepT.wrapT = THREE.ClampToEdgeWrapping;
+  const shadowT = tex((g, s) => { const gr = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2); gr.addColorStop(0, 'rgba(0,0,0,.55)'); gr.addColorStop(.6, 'rgba(0,0,0,.25)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, s, s); }, 128);
+  [crustT, cheeseT, bumpT, sauceT].forEach(t => t.repeat.set(0.45, 0.45));
+  const M = {
+    crust: new THREE.MeshStandardMaterial({ map: crustT, bumpMap: bumpT, bumpScale: 2, roughness: 0.85 }),
+    sauce: new THREE.MeshStandardMaterial({ map: sauceT, roughness: 0.45 }),
+    cheese: new THREE.MeshPhysicalMaterial({ map: cheeseT, bumpMap: bumpT, bumpScale: 3, roughness: 0.42, clearcoat: 0.35, clearcoatRoughness: 0.5 }),
+    pep: new THREE.MeshPhysicalMaterial({ map: pepT, roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.3 }), pepSide: new THREE.MeshStandardMaterial({ color: 0x6e140b, roughness: 0.5 }),
+    mush: new THREE.MeshStandardMaterial({ color: 0xcdb89c, roughness: 0.7 }), olive: new THREE.MeshStandardMaterial({ color: 0x161616, roughness: 0.25 }),
+    pepper: new THREE.MeshStandardMaterial({ color: 0x3c8c2c, roughness: 0.35 }), basil: new THREE.MeshStandardMaterial({ color: 0x2f6e29, roughness: 0.5, side: THREE.DoubleSide }),
+    onion: new THREE.MeshStandardMaterial({ color: 0xb35a8a, roughness: 0.4, transparent: true, opacity: 0.9 })
+  };
+  const R = 1.35, N = 8, TH = Math.PI * 2 / N, pizza = new THREE.Group(); scene.add(pizza);
+  const sh = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 4.4), new THREE.MeshBasicMaterial({ map: shadowT, transparent: true, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.y = -0.08; pizza.add(sh);
+  const wedge = (r, a0, a1) => { const s = new THREE.Shape(); s.moveTo(0, 0); s.absarc(0, 0, r, a0, a1, false); s.lineTo(0, 0); return s; };
+  const flat = g => { g.rotateX(-Math.PI / 2); return g; };
+  const slices = [];
+  for (let i = 0; i < N; i++) {
+    const a0 = i * TH, a1 = a0 + TH, mid = a0 + TH / 2, s = new THREE.Group();
+    s.userData = { dir: new THREE.Vector3(Math.cos(mid), 0, -Math.sin(mid)), p: 0 };
+    s.add(new THREE.Mesh(flat(new THREE.ExtrudeGeometry(wedge(R * 0.97, a0, a1), { depth: 0.07, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2, curveSegments: 20 })), M.crust));
+    const sa = new THREE.Mesh(flat(new THREE.ExtrudeGeometry(wedge(R * 0.9, a0, a1), { depth: 0.012, bevelEnabled: false, curveSegments: 20 })), M.sauce); sa.position.y = 0.09; s.add(sa);
+    const ch = new THREE.Mesh(flat(new THREE.ExtrudeGeometry(wedge(R * 0.86, a0, a1), { depth: 0.022, bevelEnabled: true, bevelThickness: 0.012, bevelSize: 0.02, bevelSegments: 2, curveSegments: 20 })), M.cheese); ch.position.y = 0.1; s.add(ch);
+    const rg = new THREE.TorusGeometry(R * 0.93, 0.115, 14, 22, TH); rg.rotateZ(a0); rg.rotateX(-Math.PI / 2); rg.scale(1, 0.85, 1); const rm = new THREE.Mesh(rg, M.crust); rm.position.y = 0.09; s.add(rm);
+    for (const a of [a0, a1]) { const cap = new THREE.Mesh(new THREE.SphereGeometry(0.115, 12, 8), M.crust); cap.scale.y = 0.85; cap.position.set(Math.cos(a) * R * 0.93, 0.09, -Math.sin(a) * R * 0.93); s.add(cap); }
+    pizza.add(s); slices.push(s);
+  }
+  const placed = [];
+  function spot(gap, maxR) { for (let k = 0; k < 60; k++) { const r = Math.sqrt(rnd()) * maxR, a = rnd() * Math.PI * 2, x = Math.cos(a) * r, z = -Math.sin(a) * r, sl = Math.floor(a / TH) % N, inner = a - sl * TH; if (r < 0.12 || Math.min(inner, TH - inner) * r < 0.06) continue; if (placed.every(p => Math.hypot(p[0] - x, p[1] - z) > gap)) { placed.push([x, z]); return { x, z, sl }; } } return null; }
+  const leaf = (() => { const s = new THREE.Shape(); s.moveTo(0, 0); s.quadraticCurveTo(0.09, 0.08, 0, 0.24); s.quadraticCurveTo(-0.09, 0.08, 0, 0); const g = new THREE.ExtrudeGeometry(s, { depth: 0.006, bevelEnabled: false }); g.translate(0, -0.12, 0); g.rotateX(-Math.PI / 2); return g; })();
+  const mushG = (() => { const s = new THREE.Shape(); s.moveTo(-0.03, -0.1); s.lineTo(-0.035, 0); s.absarc(0, 0.01, 0.1, Math.PI, 0, true); s.lineTo(0.035, 0); s.lineTo(0.03, -0.1); s.lineTo(-0.03, -0.1); const g = new THREE.ExtrudeGeometry(s, { depth: 0.016, bevelEnabled: true, bevelThickness: 0.005, bevelSize: 0.005, bevelSegments: 1 }); g.rotateX(-Math.PI / 2); return g; })();
+  const torus = (r, t, arc) => { const g = new THREE.TorusGeometry(r, t, 8, 20, arc); g.rotateX(Math.PI / 2); return g; };
+  const KINDS = {
+    pepperoni: { n: 12, gap: 0.3, make: () => new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.13, 0.03, 32), [M.pepSide, M.pep, M.pepSide]), h: 0.02 },
+    mushroom: { n: 10, gap: 0.2, make: () => new THREE.Mesh(mushG, M.mush), h: 0.012 },
+    olive: { n: 14, gap: 0.14, make: () => new THREE.Mesh(torus(0.045, 0.022, Math.PI * 2), M.olive), h: 0.02 },
+    pepper: { n: 10, gap: 0.16, make: () => new THREE.Mesh(torus(0.075, 0.016, Math.PI * 1.3), M.pepper), h: 0.018 },
+    basil: { n: 7, gap: 0.2, make: () => new THREE.Mesh(leaf, M.basil), h: 0.03 },
+    onion: { n: 9, gap: 0.16, make: () => new THREE.Mesh(torus(0.09, 0.01, Math.PI * 1.1), M.onion), h: 0.022 }
+  };
+  const tops = [];
+  for (const [kind, k] of Object.entries(KINDS)) for (let i = 0; i < k.n; i++) {
+    const p = spot(k.gap, R * 0.78); if (!p) continue;
+    const m = k.make(); m.position.set(p.x, 0.142 + k.h, p.z); m.rotation.y = rnd() * 6.3;
+    m.userData = { kind, y: 0.142 + k.h, delay: rnd() * 0.35, t0: -9, target: 0 }; m.scale.setScalar(0.0001); m.visible = false;
+    slices[p.sl].add(m); tops.push(m);
+  }
+  let clock = 0;
+  function sync(instant) { const on = toppings || window.pizzaTops || {}; for (const m of tops) { const w = on[m.userData.kind] ? 1 : 0; if (m.userData.target !== w) { m.userData.target = w; m.userData.t0 = instant ? -9 : clock + m.userData.delay; } } }
+  sync(true);
+  let sizeS = 1, sizeT = 1;
+  if (interactive) { document.addEventListener('toppings', () => sync(false)); document.addEventListener('size', e => { sizeT = { 12: 0.88, 14: 1, 18: 1.12 }[e.detail] || 1; }); }
+  let spin = 0, vel = 0.25, drag = false, lx = 0, mx = 0, my = 0, hover = false, visible = false;
+  addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; if (drag) { vel = (e.clientX - lx) * 0.25; spin += (e.clientX - lx) * 0.012; lx = e.clientX; } });
+  if (interactive) {
+    canvas.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; canvas.style.cursor = 'grabbing'; });
+    addEventListener('pointerup', () => { drag = false; canvas.style.cursor = ''; });
+    canvas.addEventListener('pointerenter', () => hover = true); canvas.addEventListener('pointerleave', () => hover = false);
+  }
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { rootMargin: '150px' }).observe(canvas);
+  function fit() { const w = canvas.clientWidth, h = canvas.clientHeight; if (w && canvas.width !== Math.round(w * renderer.getPixelRatio())) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); } }
+  let last = performance.now() / 1000;
+  const up = new THREE.Vector3(0, 1, 0), v = new THREE.Vector3();
+  function frame() {
+    const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;
+    if (visible) {
+      clock += dt; fit();
+      if (!drag) { vel += (0.25 - vel) * (1 - Math.pow(0.3, dt)); spin += vel * dt * (reduce ? 0.2 : 1); }
+      sizeS += (sizeT - sizeS) * (1 - Math.pow(0.01, dt));
+      pizza.rotation.set(my * 0.2, spin + mx * 0.3, 0); pizza.scale.setScalar(sizeS); pizza.position.y = Math.sin(clock * 1.3) * 0.04;
+      let pick = 0, best = -9;
+      slices.forEach((s, i) => { v.copy(s.userData.dir).applyAxisAngle(up, pizza.rotation.y); if (v.z > best) { best = v.z; pick = i; } });
+      slices.forEach((s, i) => { const want = interactive && hover && !drag && i === pick ? 1 : 0; s.userData.p += (want - s.userData.p) * (1 - Math.pow(0.02, dt)); s.position.copy(s.userData.dir).multiplyScalar(0.006 + s.userData.p * 0.45); s.position.y = s.userData.p * 0.2; });
+      for (const m of tops) { const u = m.userData, t = Math.max(0, Math.min(1, (clock - u.t0) / 0.55));
+        if (u.target) { const e = 1 - Math.pow(1 - t, 3), b = t < 1 ? Math.abs(Math.sin(t * Math.PI * 1.5)) * (1 - t) * 0.06 : 0; m.visible = true; m.scale.setScalar(Math.max(0.0001, Math.min(1, t * 2.2))); m.position.y = u.y + (1 - e) * 0.9 + b; }
+        else { const s = 1 - t; m.scale.setScalar(Math.max(0.0001, s)); m.visible = s > 0.01; m.position.y = u.y; } }
+      renderer.render(scene, camera);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+mountPizza(document.getElementById('pz-about'), { toppings: { pepperoni: 1, basil: 1, mushroom: 1 } });
+mountPizza(document.getElementById('pz-build'), { interactive: true });
+</script>
+</body>
+</html>

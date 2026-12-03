@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridgeline Tree Care | Tree trimming & removal in Tacoma, WA</title>
+<meta name="description" content="Ridgeline Tree Care: tree trimming, tree removal and storm cleanup in Tacoma, WA. Call (253) 555-0187 for a free estimate.">
+<meta name="theme-color" content="#10301f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cpath%20d='M32%204%2054%2040H10Z'%20fill='%23c6f432'/%3E%3Cpath%20d='M32%2016%2058%2056H6Z'%20fill='%23ff6a1a'/%3E%3Crect%20x='28'%20y='54'%20width='8'%20height='8'%20fill='%2310301f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --org:#ff6a1a; --lime:#c6f432; --cream:#f1eee4; --char:#101712; --forest:#10301f; --ink:#17201a; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Inter,system-ui,sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  a { color:inherit; }
+  img, video { display:block; max-width:100%; }
+  .mono { font-family:'Space Mono',monospace; text-transform:uppercase; letter-spacing:1.5px; font-size:13px; }
+  .disp { font-family:Archivo,sans-serif; font-weight:900; font-stretch:125%; text-transform:uppercase; line-height:.92; letter-spacing:-1px; margin:0; }
+  .x3d { --ex:#8f8574; text-shadow:1px 1px 0 var(--ex),2px 2px 0 var(--ex),3px 3px 0 var(--ex),4px 4px 0 var(--ex),5px 5px 0 var(--ex),6px 6px 0 var(--ex),7px 7px 0 var(--ex),8px 8px 0 var(--ex),14px 18px 28px rgba(0,0,0,.45); }
+  .x3d.w { --ex:#7f8a80; color:#fff; } .x3d.o { --ex:#8a2f00; color:var(--org); } .x3d.l { --ex:#4d6a00; color:var(--lime); } .x3d.f { --ex:#9aa592; color:var(--forest); }
+  .banner { position:relative; z-index:60; background:var(--lime); color:var(--char); text-align:center; font-weight:700; font-size:14px; padding:8px 14px; }
+  header { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px clamp(16px,3vw,36px); background:var(--char); color:#fff; border-bottom:3px solid var(--org); }
+  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; font-family:Archivo,sans-serif; font-weight:900; font-stretch:115%; font-size:19px; text-transform:uppercase; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .logo svg { width:30px; height:30px; flex:none; }
+  nav { display:flex; align-items:center; gap:22px; }
+  nav a { text-decoration:none; color:#dfe7dc; } nav a:hover { color:var(--lime); }
+  .pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:14px 24px; border-radius:12px; font-weight:800; text-decoration:none; font-size:16px; border:2.5px solid currentColor; background:transparent; color:inherit; cursor:pointer; font-family:inherit; transition:transform .18s, box-shadow .18s; }
+  .pill:hover { transform:translate(-2px,-2px); box-shadow:4px 4px 0 currentColor; }
+  .pill.org { background:var(--org); border-color:var(--org); color:#1a0c03; }
+  .pill.lime { background:var(--lime); border-color:var(--lime); color:var(--char); }
+  nav .pill { padding:8px 16px; font-size:14px; }
+  .hero { position:relative; min-height:calc(100svh - 58px); display:flex; align-items:flex-end; padding:clamp(90px,12vw,150px) clamp(18px,5vw,70px) clamp(50px,7vw,90px); color:#fff; overflow:hidden; background:#0c140e; }
+  .hero video, .hero .poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.08); }
+  .hero::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(8,14,10,.35),rgba(8,14,10,.15) 38%,rgba(8,14,10,.9)); }
+  .hero-in { position:relative; z-index:2; max-width:1200px; width:100%; }
+  .hero h1 { font-size:clamp(40px,10.2vw,150px); perspective:900px; }
+  .hero h1 .ln { display:block; } .hero h1 .wd { display:inline-block; white-space:nowrap; }
+  .hero h1 .ch { display:inline-block; transform-origin:50% 100%; animation:drop .9s cubic-bezier(.2,.9,.25,1.25) both; }
+  @keyframes drop { from { opacity:0; transform:translateY(-60px) rotateX(80deg); } to { opacity:1; transform:none; } }
+  .hero p.lead { max-width:580px; font-size:clamp(16px,1.6vw,20px); color:#e6eee2; margin:26px 0; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; }
+  .hero .kick { color:var(--lime); margin-bottom:18px; display:flex; align-items:center; gap:12px; }
+  .hero .kick::before { content:''; width:36px; height:2px; background:var(--lime); }
+  .rating-chip { margin-top:22px; color:#e6eee2; } .rating-chip b { color:var(--lime); }
+  .sticker { position:absolute; z-index:3; right:clamp(16px,5vw,70px); top:clamp(24px,6vw,70px); width:clamp(104px,13vw,170px); aspect-ratio:1; border-radius:50%; background:var(--org); display:grid; place-items:center; box-shadow:0 12px 30px rgba(0,0,0,.4); }
+  .sticker svg { position:absolute; inset:0; width:100%; height:100%; animation:spin 14s linear infinite; }
+  .sticker .mid { width:42%; aspect-ratio:1; border-radius:50%; background:var(--lime); display:grid; place-items:center; font:900 clamp(18px,2.4vw,30px) Archivo,sans-serif; color:var(--forest); }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .mq { position:relative; z-index:4; overflow:hidden; margin-top:-40px; padding:22px 0; }
+  .marquee { background:var(--lime); color:var(--char); border-block:3px solid var(--char); transform:rotate(-1.6deg) scale(1.04); overflow:hidden; white-space:nowrap; }
+  .marquee .track { display:inline-flex; gap:34px; padding:14px 0; animation:slide 26s linear infinite; font-family:Archivo,sans-serif; font-weight:900; font-stretch:120%; font-size:clamp(18px,2.2vw,28px); text-transform:uppercase; }
+  .marquee .track span::after { content:'\2726'; margin-left:34px; color:var(--org); }
+  @keyframes slide { to { transform:translateX(-50%); } }
+  section { position:relative; padding:clamp(80px,10vw,140px) clamp(18px,5vw,70px); }
+  .wrap { max-width:1200px; margin:0 auto; }
+  .about .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(30px,6vw,90px); align-items:center; }
+  .frame { position:relative; }
+  .frame .ph { border:6px solid var(--char); border-radius:22px; overflow:hidden; box-shadow:14px 14px 0 var(--org); aspect-ratio:4/5; }
+  .frame .ph img { width:100%; height:100%; object-fit:cover; transform:scale(1.12); }
+  .badge { position:absolute; right:-24px; bottom:40px; padding:16px 20px; background:var(--lime); border:3px solid var(--char); box-shadow:6px 6px 0 var(--char); rotate:-5deg; font:900 22px/1 Archivo,sans-serif; text-transform:uppercase; }
+  .badge small { display:block; font:700 12px 'Space Mono',monospace; margin-top:6px; }
+  .about h2 { font-size:clamp(44px,6.4vw,96px); color:var(--forest); } .about h2 .o { color:var(--org); }
+  .about p { font-size:17px; color:#3d4a40; max-width:520px; }
+  .tags { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .tags span { padding:8px 16px; border:2px solid var(--char); border-radius:30px; font-family:'Space Mono',monospace; font-size:13px; text-transform:uppercase; }
+  .tags span:first-child { background:var(--lime); }
+  .svc { background:var(--org); overflow:hidden; }
+  .svc::before { content:''; position:absolute; left:0; right:0; top:0; height:26px; background:repeating-linear-gradient(-45deg,var(--char) 0 18px,var(--lime) 18px 36px); }
+  .svc h2 { font-size:clamp(40px,6.6vw,100px); }
+  .svc .x3d.w { --ex:#8a2f00; } .svc .x3d.f { --ex:#a84300; color:var(--char); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:26px; margin-top:40px; }
+  .card { background:var(--cream); border:3px solid var(--char); border-radius:16px; padding:22px 20px; box-shadow:8px 8px 0 var(--char); transition:transform .25s; }
+  .card:nth-child(2n) { rotate:1.2deg; } .card:nth-child(3n) { rotate:-1.3deg; }
+  .card:hover { transform:translateY(-6px); }
+  .card .n { font:700 13px 'Space Mono',monospace; color:#b83f00; }
+  .card h3 { font-family:Archivo,sans-serif; font-weight:900; font-stretch:115%; text-transform:uppercase; font-size:22px; line-height:1.05; margin:8px 0 10px; }
+  .card p { margin:0; font-size:15px; color:#4a554c; }
+  .job { padding:0; height:320vh; background:#1c2e22; }
+  .job .stick { position:sticky; top:58px; height:calc(100vh - 58px); overflow:hidden; }
+  .job canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  .job .over { position:absolute; left:clamp(18px,5vw,70px); top:clamp(30px,6vw,70px); color:#fff; max-width:560px; pointer-events:none; }
+  .job h2 { font-size:clamp(40px,6vw,90px); }
+  .steps { display:flex; gap:10px; margin-top:22px; flex-wrap:wrap; }
+  .steps span { padding:9px 16px; border-radius:30px; border:2px solid rgba(255,255,255,.4); background:rgba(0,0,0,.25); font:700 13px 'Space Mono',monospace; text-transform:uppercase; transition:background .3s, color .3s, border-color .3s; }
+  .steps span.on { background:var(--lime); color:var(--char); border-color:var(--lime); }
+  .job .tip { position:absolute; left:50%; bottom:24px; translate:-50% 0; color:#dfe7dc; white-space:nowrap; }
+  .strip { background:var(--cream); padding:clamp(70px,9vw,120px) 0; overflow:hidden; }
+  .strip .row { display:flex; gap:clamp(14px,2vw,26px); justify-content:center; will-change:transform; }
+  .strip figure { margin:0; flex:0 0 clamp(200px,24vw,340px); background:#fff; padding:12px 12px 44px; border:2px solid var(--char); box-shadow:8px 8px 0 var(--char); }
+  .strip figure:nth-child(odd) { rotate:-3deg; } .strip figure:nth-child(even) { rotate:2.5deg; translate:0 26px; }
+  .strip img { width:100%; aspect-ratio:1; object-fit:cover; }
+  .reviews { padding-top:20px; }
+  .score { display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:10px; }
+  .score .big { font-size:clamp(96px,14vw,200px); }
+  .score .stars { color:var(--org); font-size:30px; letter-spacing:4px; }
+  .notes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:30px; margin-top:44px; }
+  .pad { position:relative; padding:46px 26px 22px; border:2px solid var(--char); box-shadow:8px 8px 0 var(--char); background:#fff; }
+  .pad::before { content:''; position:absolute; left:16px; right:16px; top:14px; height:12px; background:radial-gradient(circle,var(--char) 3.5px,transparent 4.5px) 0 0/22px 12px repeat-x; }
+  .pad:nth-child(1) { background:var(--lime); rotate:-2deg; } .pad:nth-child(2) { rotate:1.5deg; translate:0 18px; } .pad:nth-child(3) { background:#ffd9c2; rotate:-1deg; }
+  .pad p { margin:0 0 16px; font-size:17px; }
+  .pad small { display:flex; justify-content:space-between; gap:10px; border-top:1.5px solid rgba(0,0,0,.25); padding-top:10px; }
+  .est { background:var(--forest); color:#fff; }
+  .est .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(30px,6vw,90px); align-items:start; }
+  .est h2 { font-size:clamp(44px,6.6vw,100px); }
+  .est .x3d.w { --ex:#06190e; } .est .x3d.l { --ex:#3c5300; }
+  form { display:grid; gap:12px; }
+  label { font:700 13px 'Space Mono',monospace; text-transform:uppercase; display:grid; gap:6px; color:#dfe7dc; }
+  input, select, textarea { width:100%; min-width:0; padding:14px; border-radius:12px; border:2.5px solid #fff; background:#0b2216; color:#fff; font:16px Inter,sans-serif; }
+  input:focus, select:focus, textarea:focus { outline:none; border-color:var(--lime); }
+  .row2 { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
+  .hours { width:100%; border-collapse:collapse; font-family:'Space Mono',monospace; font-size:14px; margin-top:26px; }
+  .hours td { padding:10px 0; border-bottom:1.5px dashed rgba(255,255,255,.35); text-transform:uppercase; }
+  .hours td:last-child { text-align:right; }
+  .addr { font-size:18px; margin:18px 0 22px; }
+  footer { background:var(--char); color:#b9c4b6; padding:60px clamp(18px,5vw,70px) 120px; overflow:hidden; }
+  footer .word { font-family:Archivo,sans-serif; font-weight:900; font-stretch:125%; text-transform:uppercase; font-size:clamp(40px,9vw,140px); line-height:.9; color:var(--org); overflow-wrap:anywhere; }
+  footer p { margin:22px 0 0; font-size:14px; }
+  .rv { opacity:0; transform:translateY(50px); transition:opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+  .rv.in { opacity:1; transform:none; }
+  .callbar { display:none; }
+  @media (max-width:860px) {
+    nav a:not(.pill), nav .pill { display:none; }
+    .about .wrap, .est .wrap, .notes, .row2 { grid-template-columns:minmax(0,1fr); }
+    .frame { margin:0 20px 40px 10px; } .badge { right:-12px; }
+    .strip .row { justify-content:flex-start; }
+    .sticker { top:16px; right:14px; }
+    .job .over { right:18px; }
+    .callbar { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:70; gap:10px; }
+    .callbar a { flex:1; }
+    .callbar .pill:not(.org) { background:var(--char); color:#fff; border-color:var(--char); }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .rv { opacity:1; transform:none; transition:none; }
+    .hero h1 .ch, .marquee .track, .sticker svg { animation:none; }
+    .hero video { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 54 40H10Z" fill="#c6f432"/><path d="M32 16 58 56H6Z" fill="#ff6a1a"/><rect x="28" y="54" width="8" height="8" fill="#fff"/></svg>Ridgeline Tree Care</a>
+  <nav class="mono" aria-label="Main"><a href="#services">Services</a><a href="#job">The job</a><!--if:reviews--><a href="#reviews">Reviews</a><!--/if:reviews--><a href="#estimate">Free estimate</a><a class="pill lime" href="tel:+12535550187">Call (253) 555-0187</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <img class="poster" src="video/hero.jpg" alt="">
+    <video autoplay muted loop playsinline preload="auto" poster="video/hero.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
+    <div class="sticker" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text fill="#1a0c03" font-family="Space Mono, monospace" font-size="16" font-weight="700"><textPath href="#circ" textLength="462" lengthAdjust="spacing">FREE ESTIMATES · 24/7 STORM HELP · FULL CLEANUP · </textPath></text></svg>
+      <div class="mid">24/7</div>
+    </div>
+    <div class="hero-in">
+      <div class="kick mono">Tree service · Tacoma, WA</div>
+      <h1 class="disp" id="h1"><span class="ln x3d w">Trees</span><span class="ln x3d o">done right.</span></h1>
+      <p class="lead">Trimming, removal and storm cleanup by certified climbers. Free estimates, fair prices, and we haul everything away.</p>
+      <div class="btns"><a class="pill org" href="#estimate">Free estimate</a><a class="pill" href="tel:+12535550187">Call (253) 555-0187</a></div>
+      <!--if:rating--><div class="rating-chip mono"><b>★ 4.9</b> · 186 Google reviews</div><!--/if:rating-->
+    </div>
+  </section>
+  <div class="mq" aria-hidden="true"><div class="marquee"><div class="track"><span>Tree trimming &amp; pruning</span><span>Tree removal</span><span>Storm damage cleanup</span><span>Stump grinding</span><span>Firewood &amp; hauling</span><span>Free estimates</span><span>Tree trimming &amp; pruning</span><span>Tree removal</span><span>Storm damage cleanup</span><span>Stump grinding</span><span>Firewood &amp; hauling</span><span>Free estimates</span></div></div></div>
+
+  <section class="about">
+    <div class="wrap">
+      <div class="frame rv">
+        <div class="ph"><img src="img/photo-1.jpg" alt="Arborist cutting a large limb from a harness" data-speed="-0.06"></div>
+        <div class="badge" data-speed="0.1">Free<br>estimates<small>Call or text</small></div>
+      </div>
+      <div>
+        <div class="mono rv" style="color:#b83f00">The crew</div>
+        <h2 class="disp rv">Up high.<br><span class="o">Safe &amp; clean.</span></h2>
+        <p class="rv">Ridgeline is a crew of certified climbers in Tacoma. We trim, take down and grind out trees of any size, even in tight backyards next to the house, and we haul every last branch away.</p>
+        <div class="tags rv"><span>Free estimates</span><span>Certified climbers</span><span>Storm help</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" id="services">
+    <div class="wrap">
+      <div class="mono rv" style="color:var(--char)">Services</div>
+      <h2 class="disp rv"><span class="x3d w">What we</span> <span class="x3d f">do.</span></h2>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="job" id="job">
+    <div class="stick">
+      <canvas id="forest" role="img" aria-label="3D tree being trimmed, taken down and cleaned up as you scroll"></canvas>
+      <div class="over">
+        <div class="mono" style="color:var(--lime)">Watch the job</div>
+        <h2 class="disp"><span class="x3d w" id="jobline">Trim it.</span></h2>
+        <div class="steps"><span class="on">1 Trim</span><span>2 Take down</span><span>3 Clean up</span></div>
+      </div>
+      <div class="tip mono">Keep scrolling · tap a tree</div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="row"><figure><img src="img/photo-2.jpg" alt="Climber roped into a tall tree" loading="lazy"></figure><figure><img src="img/photo-3.jpg" alt="Crew member cutting a trunk with a chainsaw" loading="lazy"></figure><figure><img src="img/photo-4.jpg" alt="Crew member next to cut lumber in the woods" loading="lazy"></figure></div></div>
+
+  <!--if:reviews--><section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="mono" style="color:#b83f00">What people say</div>
+      <div class="score rv"><span class="disp big x3d f">4.9</span><div><div class="stars" role="img" aria-label="4.9 out of 5 stars">★★★★★</div><div class="mono">Rated 4.9 across 186 Google reviews</div></div></div>
+      <div class="notes"><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Took down a huge fir leaning over our house without touching a thing. Cleaned up better than before they came.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Came out the morning after the windstorm and had the driveway clear by lunch. Fair price too.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Great crew, on time, and the estimate was exactly what we paid.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure></div>
+    </div>
+  </section><!--/if:reviews-->
+
+  <section class="est" id="estimate">
+    <div class="wrap">
+      <div>
+        <div class="mono" style="color:var(--lime)">Free estimate</div>
+        <h2 class="disp"><span class="x3d w">Tell us</span><br><span class="x3d l">about it.</span></h2>
+        <p class="addr">123 Main St, Tacoma, WA</p>
+        <div class="btns"><a class="pill lime" href="tel:+12535550187">Call (253) 555-0187</a></div>
+        <!--if:hours--><table class="hours"><tr><td>Mon - Fri</td><td>7 AM - 6 PM</td></tr><tr><td>Saturday</td><td>8 AM - 2 PM</td></tr><tr><td>Sunday</td><td>Emergencies only</td></tr></table><!--/if:hours-->
+      </div>
+      <form id="est">
+        <div class="row2"><label>Name<input name="name" autocomplete="name" required></label><label>Phone<input name="phone" type="tel" autocomplete="tel" required></label></div>
+        <label>What do you need?<select name="svc" id="svc-select"></select></label>
+        <label>Details<textarea name="msg" rows="4" placeholder="How many trees, how tall, anything near the house?"></textarea></label>
+        <button class="pill org" type="submit">Send by text</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="word">Ridgeline Tree Care</div><p>© 2026 Ridgeline Tree Care · 123 Main St, Tacoma, WA · Website by Beverly Web Studio</p></footer>
+<div class="callbar"><a class="pill org" href="tel:+12535550187">Call now</a><a class="pill" href="#estimate">Free estimate</a></div>
+
+<script type="application/json" id="svc-data">[{"name":"Tree trimming & pruning","desc":"Healthier trees, more light, and no branches over your roof or power lines."},{"name":"Tree removal","desc":"Dead, leaning or unwanted trees taken down in sections, safely, even in tight yards."},{"name":"Storm damage cleanup","desc":"Fallen trees and hanging limbs cleared fast. We help with insurance photos."},{"name":"Stump grinding","desc":"Stumps ground below the soil so you can plant grass again."},{"name":"Firewood & hauling","desc":"We cut it to length or haul it all away. Your choice."}]</script>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var h1 = document.getElementById('h1'), k = 0;
+  Array.prototype.forEach.call(h1.querySelectorAll('.ln'), function (ln) {
+    ln.innerHTML = ln.textContent.split(' ').map(function (w) { return '<span class="wd">' + w.split('').map(function (c) { return '<span class="ch" style="animation-delay:' + (0.15 + (k++) * 0.045).toFixed(3) + 's">' + esc(c) + '</span>'; }).join('') + '</span>'; }).join(' ');
+  });
+  var svc = JSON.parse(document.getElementById('svc-data').textContent);
+  document.getElementById('cards').innerHTML = svc.map(function (s, i) { return '<article class="card rv"><div class="n">No. ' + String(i + 1).padStart(2, '0') + '</div><h3>' + esc(s.name) + '</h3><p>' + esc(s.desc) + '</p></article>'; }).join('');
+  document.getElementById('svc-select').innerHTML = svc.map(function (s) { return '<option>' + esc(s.name) + '</option>'; }).join('') + '<option>Something else</option>';
+  document.getElementById('est').addEventListener('submit', function (e) {
+    e.preventDefault(); var f = e.target;
+    location.href = 'sms:+12535550187?&body=' + encodeURIComponent('Hi, this is ' + f.name.value + ' (' + f.phone.value + '). I need: ' + f.svc.value + '. ' + f.msg.value);
+  });
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+  Array.prototype.forEach.call(document.querySelectorAll('.rv'), function (el) { io.observe(el); });
+  var par = Array.prototype.slice.call(document.querySelectorAll('[data-speed]')), strip = document.querySelector('.strip .row'), mx = 0, my = 0;
+  addEventListener('pointermove', function (e) { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+  function tick() {
+    if (!reduce) {
+      par.forEach(function (el) { var r = el.parentNode.getBoundingClientRect(), c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = 'translate3d(0,' + (c * +el.dataset.speed).toFixed(1) + 'px,0)' + (el.tagName === 'IMG' ? ' scale(1.12)' : ''); });
+      if (strip) { var sr = strip.getBoundingClientRect(); strip.style.transform = 'translate3d(' + ((sr.top - innerHeight / 2) * 0.3).toFixed(1) + 'px,0,0)'; }
+      if (scrollY < innerHeight * 1.2) h1.style.transform = 'rotateX(' + (my * -10).toFixed(2) + 'deg) rotateY(' + (mx * 14).toFixed(2) + 'deg)';
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+const canvas = document.getElementById('forest'), section = document.getElementById('job');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch (e) { canvas.style.display = 'none'; }
+if (renderer) {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const scene = new THREE.Scene(); scene.fog = new THREE.Fog(0x24382b, 16, 46);
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 120);
+  scene.add(new THREE.HemisphereLight(0xcfe8ff, 0x2a3a1c, 0.9));
+  const sun = new THREE.DirectionalLight(0xffc27a, 3.2); sun.position.set(-10, 9, 6); sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, near: 1, far: 40 }); sun.shadow.bias = -0.002; scene.add(sun);
+  let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const skyC = document.createElement('canvas'); skyC.width = 2; skyC.height = 256; const sg = skyC.getContext('2d'), gr = sg.createLinearGradient(0, 0, 0, 256);
+  gr.addColorStop(0, '#16263a'); gr.addColorStop(0.45, '#3b5a5a'); gr.addColorStop(0.62, '#e8a25e'); gr.addColorStop(0.7, '#24382b'); gr.addColorStop(1, '#24382b'); sg.fillStyle = gr; sg.fillRect(0, 0, 2, 256);
+  const skyT = new THREE.CanvasTexture(skyC); skyT.colorSpace = THREE.SRGBColorSpace;
+  const sky = new THREE.Mesh(new THREE.SphereGeometry(80, 24, 16), new THREE.MeshBasicMaterial({ map: skyT, side: THREE.BackSide, fog: false })); scene.add(sky);
+  const hill = (x, z, d) => d < 6 ? 0 : (Math.sin(x * 0.25) + Math.cos(z * 0.22)) * 0.45 * Math.min(1, (d - 6) / 6);
+  const gGeo = new THREE.CircleGeometry(45, 90); gGeo.rotateX(-Math.PI / 2); const gp = gGeo.attributes.position;
+  for (let i = 0; i < gp.count; i++) { const x = gp.getX(i), z = gp.getZ(i); gp.setY(i, hill(x, z, Math.hypot(x, z))); } gGeo.computeVertexNormals();
+  const ground = new THREE.Mesh(gGeo, new THREE.MeshStandardMaterial({ color: 0x3d6a33, roughness: 1, flatShading: true })); ground.receiveShadow = true; scene.add(ground);
+  const bark = new THREE.MeshStandardMaterial({ color: 0x5a3f2a, roughness: 0.95, flatShading: true });
+  const greens = [0x4f8a3a, 0x5f9c3f, 0x3f7a35, 0x6aa84a, 0x7cb24f].map(c => new THREE.MeshStandardMaterial({ color: c, roughness: 0.85, flatShading: true }));
+  function blob(r) { const g = new THREE.IcosahedronGeometry(r, 1), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const k = 1 + (rnd() - .5) * 0.22; p.setXYZ(i, p.getX(i) * k, p.getY(i) * k * 0.9, p.getZ(i) * k); } g.computeVertexNormals(); const m = new THREE.Mesh(g, greens[(rnd() * greens.length) | 0]); m.castShadow = true; return m; }
+  function pine(h) { const t = new THREE.Group(), tr = new THREE.Mesh(new THREE.CylinderGeometry(0.08 * h / 3, 0.14 * h / 3, h * 0.35, 6), bark); tr.position.y = h * 0.17; tr.castShadow = true; t.add(tr); for (let i = 0; i < 3; i++) { const c = new THREE.Mesh(new THREE.ConeGeometry(h * (0.3 - i * 0.07), h * 0.42, 7), greens[(rnd() * 3) | 0]); c.position.y = h * (0.38 + i * 0.2); c.castShadow = true; t.add(c); } return t; }
+  function round(h) { const t = new THREE.Group(), tr = new THREE.Mesh(new THREE.CylinderGeometry(0.1 * h / 3, 0.16 * h / 3, h * 0.55, 6), bark); tr.position.y = h * 0.27; tr.castShadow = true; t.add(tr); for (let i = 0; i < 3; i++) { const b = blob(h * (0.24 + rnd() * 0.08)); b.position.set((rnd() - .5) * h * 0.3, h * (0.62 + rnd() * 0.2), (rnd() - .5) * h * 0.3); t.add(b); } return t; }
+  const forest = [];
+  for (let i = 0; i < 90; i++) {
+    const a = rnd() * Math.PI * 2, d = 6.5 + Math.sqrt(rnd()) * 26, x = Math.cos(a) * d, z = Math.sin(a) * d;
+    if (z > 4 && Math.abs(x) < 7) continue;
+    const h = 2.2 + rnd() * 2.8, t = rnd() < 0.45 ? pine(h) : round(h); t.position.set(x, hill(x, z, d) - 0.05, z); t.rotation.y = rnd() * 6; t.userData = { shake: 0 }; scene.add(t); forest.push(t);
+  }
+  const job = new THREE.Group(); scene.add(job);
+  const pivot = new THREE.Group(); pivot.position.y = 0.36; pivot.userData = { shake: 0 }; job.add(pivot);
+  const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.3, 4.2, 9), bark); trunk.position.y = 1.74; trunk.castShadow = true; pivot.add(trunk);
+  const stump = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.32, 0.35, 9), bark); stump.position.y = 0.17; stump.castShadow = true; job.add(stump);
+  const ringT = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#d9b27c'; g.fillRect(0, 0, 128, 128); g.strokeStyle = '#a77b4a'; for (let r = 6; r < 64; r += 7) { g.lineWidth = 1.5; g.beginPath(); g.arc(64, 64, r, 0, 7); g.stroke(); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  const ringM = new THREE.MeshStandardMaterial({ map: ringT, roughness: 0.9 });
+  const cut = new THREE.Mesh(new THREE.CircleGeometry(0.31, 18), ringM); cut.rotation.x = -Math.PI / 2; cut.position.y = 0.352; cut.visible = false; job.add(cut);
+  const limbs = [], LN = 8;
+  for (let i = 0; i < LN; i++) {
+    const y = 1.34 + (i / LN) * 2.2, a = i * 2.4 + 0.3, len = 1.5 - (i / LN) * 0.6, limb = new THREE.Group(); limb.position.set(0, y, 0); limb.rotation.set(0, a, 0);
+    const br = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.08, len, 6), bark); br.rotation.z = -1.05; br.position.set(len * 0.43, len * 0.25, 0); br.castShadow = true; limb.add(br);
+    const lv = new THREE.Group(); lv.position.set(len * 0.85, len * 0.5 + 0.1, 0);
+    for (let k = 0; k < 2; k++) { const b = blob(0.55 + rnd() * 0.25); b.position.set((rnd() - .5) * 0.4, (rnd() - .2) * 0.3, (rnd() - .5) * 0.4); lv.add(b); }
+    limb.add(lv); pivot.add(limb); limbs.push({ limb, home: limb.position.clone(), rot: limb.rotation.clone(), spin: (rnd() - .5) * 4, drift: new THREE.Vector3((rnd() - .5) * 2, 0, (rnd() - .5) * 2) });
+  }
+  const crown = blob(1.05); crown.position.y = 4.14; pivot.add(crown);
+  const logs = new THREE.Group(); job.add(logs);
+  for (let i = 0; i < 5; i++) { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 1.1, 10), [bark, ringM, ringM]); l.rotation.z = Math.PI / 2; const row = i < 3 ? 0 : 1; l.position.set(2.2, 0.22 + row * 0.4, (row ? (i - 3.5) : (i - 1)) * 0.46 + 0.6); l.castShadow = true; logs.add(l); }
+  const LC = 140, lg = new THREE.PlaneGeometry(0.09, 0.06), lm = [0xd8902a, 0x9bd36a, 0xe0b040, 0x6aa84a].map(c => new THREE.MeshStandardMaterial({ color: c, side: THREE.DoubleSide, roughness: 0.8 })), fx = [];
+  for (let i = 0; i < LC; i++) { const m = new THREE.Mesh(lg, lm[i % 4]); m.position.set((rnd() - .5) * 16, rnd() * 7, (rnd() - .5) * 12); m.userData = { v: 0.25 + rnd() * 0.4, ph: rnd() * 6, burst: null }; scene.add(m); fx.push(m); }
+  function burst(at) { let n = 0; for (const m of fx) { if (n > 28) break; if (m.userData.burst) continue; m.position.copy(at).add(new THREE.Vector3((rnd() - .5) * 1.2, (rnd() - .2) * 1.2, (rnd() - .5) * 1.2)); m.userData.burst = new THREE.Vector3((rnd() - .5) * 2, rnd() * 1.5, (rnd() - .5) * 2); n++; } }
+
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  // camera path: wide -> close on the trim -> side view of the fall -> high view of the cleanup
+  const CAMS = [{ pos: V(1.5, 3.4, 10.5), look: V(-2.2, 2.4, 0) }, { pos: V(-1.5, 2.9, 7.8), look: V(-2.4, 2.2, 0) }, { pos: V(6, 2.5, 8), look: V(-1.4, 1.1, 0) }, { pos: V(1, 9, 13), look: V(-1.4, 0.4, 0) }];
+  const cur = { pos: CAMS[0].pos.clone(), look: CAMS[0].look.clone(), trim: 0, fall: 0 };
+  let mx = 0, my = 0, visible = false, phone = false;
+  addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+  canvas.parentNode.addEventListener('click', e => {
+    const r = canvas.getBoundingClientRect(); ndc.set((e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera);
+    const hit = ray.intersectObjects([...forest, pivot], true)[0]; if (!hit) return;
+    let o = hit.object; while (o.parent && !forest.includes(o) && o !== pivot) o = o.parent; o.userData.shake = 1; burst(hit.point);
+  });
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { rootMargin: '100px' }).observe(canvas);
+  function fit() { const w = canvas.clientWidth, h = canvas.clientHeight; phone = w < 820; if (canvas.width !== Math.round(w * renderer.getPixelRatio())) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = phone ? 55 : 40; camera.updateProjectionMatrix(); } }
+  const lines = ['Trim it.', 'Drop it.', 'Clean it up.'], jl = document.getElementById('jobline'), steps = document.querySelectorAll('.steps span');
+  let stage = -1;
+  const ease = t => t * t * (3 - 2 * t), clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  let clock = 0, last = performance.now() / 1000;
+  function frame() {
+    const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;
+    if (visible) {
+      clock += dt; fit();
+      const r = section.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight));
+      const tTrim = clamp(p / 0.36), tFall = clamp((p - 0.42) / 0.24);
+      const st = p < 0.4 ? 0 : p < 0.7 ? 1 : 2;
+      if (st !== stage) { stage = st; jl.textContent = lines[st]; steps.forEach((s, i) => s.classList.toggle('on', i <= st)); }
+      const ci = Math.min(2.999, p * 3.2), a = CAMS[Math.floor(ci)], b = CAMS[Math.floor(ci) + 1], f = ease(ci % 1);
+      const tp = a.pos.clone().lerp(b.pos, f), tl = a.look.clone().lerp(b.look, f);
+      if (phone) { tp.x *= 0.3; tp.z *= 1.35; tp.y *= 1.15; tl.set(0.2, tl.y - 0.9, 0); }
+      const k = 1 - Math.pow(0.004, dt), kk = 1 - Math.pow(0.05, dt);
+      cur.pos.lerp(tp, k); cur.look.lerp(tl, k); cur.trim += (tTrim - cur.trim) * kk; cur.fall += (tFall - cur.fall) * kk;
+      camera.position.copy(cur.pos).add(V(mx * 1.0, -my * 0.5, 0)); camera.lookAt(cur.look);
+      limbs.forEach((L, i) => { const order = LN - 1 - i, q = clamp(cur.trim * (LN + 1) - order), g = q * q;
+        L.limb.position.set(L.home.x + L.drift.x * q, L.home.y - g * (L.home.y + 0.1), L.home.z + L.drift.z * q);
+        L.limb.rotation.set(L.rot.x + L.spin * g * 0.6, L.rot.y, L.rot.z + g * 1.2); L.limb.scale.setScalar(Math.max(0.0001, 1 - Math.max(0, q - 0.8) * 4.5)); });
+      crown.scale.setScalar(Math.max(0.0001, 1 - Math.max(0, cur.trim - 0.85) * 6.6));
+      pivot.rotation.z = -ease(clamp(cur.fall * 1.15)) * (Math.PI / 2 - 0.08);
+      pivot.rotation.x = pivot.userData.shake > 0 ? Math.sin(clock * 30) * 0.04 * pivot.userData.shake : 0;
+      if (pivot.userData.shake > 0) pivot.userData.shake -= dt * 1.2;
+      const gone = clamp((cur.fall - 0.9) * 10); pivot.scale.setScalar(Math.max(0.0001, 1 - gone)); pivot.visible = gone < 0.999;
+      logs.visible = cur.fall > 0.9; logs.scale.setScalar(Math.max(0.0001, gone)); cut.visible = cur.fall > 0.02;
+      for (const t of forest) { const s = t.userData.shake; if (s > 0) { t.rotation.z = Math.sin(clock * 30) * 0.06 * s; t.userData.shake = Math.max(0, s - dt * 1.2); } }
+      for (const m of fx) { const u = m.userData;
+        if (u.burst) { m.position.addScaledVector(u.burst, dt); u.burst.y -= dt * 1.2; u.burst.multiplyScalar(1 - dt * 0.8); if (m.position.y < 0.05) { u.burst = null; m.position.y = 7; } }
+        else { m.position.y -= u.v * dt * (reduce ? 0.3 : 1); m.position.x += Math.sin(clock * 1.5 + u.ph) * dt * 0.4; if (m.position.y < 0) m.position.y = 7; }
+        m.rotation.set(clock * 2 + u.ph, clock * 1.3 + u.ph, 0); }
+      sky.position.copy(camera.position);
+      renderer.render(scene, camera);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>

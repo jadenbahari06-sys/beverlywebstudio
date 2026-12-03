@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Harbor Point Realty: homes for sale in Maple Falls and nearby towns, and local agents to help you buy or sell. Sample website by Beverly Web Studio.">
+<title>Harbor Point Realty | Maple Falls Homes for Sale</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%2324343d'/%3E%3Cpath%20d='M7%2017%2016%209l9%208v8H7z'%20fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --slate:#24343d; --slate2:#1a262d; --accent:#7a5c3e; --sand:#f6f3ee; --line:#e2ddd4; --ink:#22282c; --muted:#5d666b; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  body { font:16.5px/1.65 'Work Sans',system-ui,sans-serif; color:var(--ink); background:#fff; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  [id] { scroll-margin-top:80px; }
+  h1, h2, h3, .price, .logo { font-family:'Libre Baskerville',Georgia,serif; font-weight:400; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .sample { background:#000; color:#bbb; font-size:12px; text-align:center; padding:4px 10px; }
+
+  header { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; justify-content:space-between; height:74px; gap:16px; }
+  .logo { font-size:21px; text-decoration:none; color:var(--slate); letter-spacing:.02em; white-space:nowrap; }
+  .logo small { font-family:'Work Sans',sans-serif; font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); display:block; margin-top:2px; }
+  .nav { display:flex; gap:28px; font-weight:500; font-size:15px; }
+  .nav a { text-decoration:none; } .nav a:hover { color:var(--accent); }
+  .btn { display:inline-block; text-decoration:none; font:600 15px 'Work Sans',sans-serif; letter-spacing:.03em; padding:13px 24px; background:var(--slate); color:#fff; border:0; cursor:pointer; white-space:nowrap; }
+  .btn:hover { background:var(--slate2); }
+  .btn.light { background:#fff; color:var(--slate); }
+  .btn.light:hover { background:#eee; }
+
+  .hero { position:relative; min-height:76vh; display:flex; align-items:center; color:#fff; background:#2b3a44 url(../img/px-1396122-lg.jpg) center/cover no-repeat; }
+  .hero::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(18,26,31,.78) 0%, rgba(18,26,31,.45) 60%, rgba(18,26,31,.1) 100%); }
+  .hero .wrap { position:relative; width:100%; }
+  .hero h1 { font-size:clamp(38px,5.4vw,64px); line-height:1.12; max-width:680px; margin-bottom:16px; }
+  .hero p { font-size:18px; max-width:520px; color:#eef1f3; margin-bottom:26px; }
+  .search { display:flex; max-width:540px; background:#fff; }
+  .search input { flex:1; min-width:0; width:0; border:0; padding:15px 16px; font:inherit; font-size:16px; color:var(--ink); }
+  .searchmsg { margin-top:10px; font-size:14px; color:#e3e8eb; min-height:1.2em; }
+
+  section { padding:80px 0; }
+  h2 { font-size:clamp(30px,3.8vw,42px); line-height:1.15; color:var(--slate); margin-bottom:10px; }
+  .lead { color:var(--muted); max-width:620px; margin-bottom:34px; }
+  .row { display:flex; justify-content:space-between; align-items:end; gap:16px; flex-wrap:wrap; }
+
+  .listings { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .home img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+  .home .tag { display:inline-block; margin:14px 0 6px; font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+  .price { font-size:26px; color:var(--slate); line-height:1.2; }
+  .addr { color:var(--muted); margin:2px 0 10px; }
+  .meta { list-style:none; display:flex; gap:16px; flex-wrap:wrap; font-size:14px; border-top:1px solid var(--line); padding-top:10px; color:#3a4246; }
+
+  .sell { background:var(--sand); }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .split img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+  .checks { list-style:none; margin:20px 0 26px; }
+  .checks li { padding:9px 0 9px 26px; border-bottom:1px solid var(--line); position:relative; }
+  .checks li::before { content:""; position:absolute; left:2px; top:16px; width:10px; height:6px; border-left:2px solid var(--accent); border-bottom:2px solid var(--accent); transform:rotate(-45deg); }
+
+  .team { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .agent { border-top:2px solid var(--slate); padding-top:16px; }
+  .agent h3 { font-size:21px; color:var(--slate); }
+  .agent p { color:var(--muted); font-size:15px; }
+  .agent a { font-size:15px; }
+
+  .contact { background:var(--slate); color:#fff; }
+  .contact h2 { color:#fff; }
+  .contact .lead { color:#c3ced4; }
+  .contact dl div { display:flex; justify-content:space-between; gap:16px; padding:12px 0; border-bottom:1px solid rgba(255,255,255,.15); }
+  .contact dt { color:#c3ced4; }
+  .contact dd { text-align:right; }
+  footer { background:var(--slate2); color:#96a5ad; font-size:14px; padding:26px 0; }
+  footer .wrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .callbar { display:none; }
+
+  @media (max-width:900px) {
+    .nav { display:none; }
+    .listings, .team { grid-template-columns:1fr 1fr; }
+    .split { grid-template-columns:minmax(0,1fr); }
+    section { padding:56px 0; }
+  }
+  @media (max-width:620px) {
+    .listings, .team { grid-template-columns:minmax(0,1fr); }
+    .bar .btn { display:none; }
+    .callbar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:20; }
+    .callbar a { flex:1; text-align:center; padding:15px; font:600 16px 'Work Sans',sans-serif; text-decoration:none; background:var(--slate); color:#fff; }
+    .callbar a + a { background:var(--accent); }
+    footer { padding-bottom:80px; }
+    .wrap { padding:0 18px; }
+    .search .btn { padding:13px 16px; }
+    .contact dl div { flex-direction:column; gap:2px; } .contact dd { text-align:left; }
+  }
+</style>
+</head>
+<body>
+<div class="sample">Sample website by Beverly Web Studio · made-up business</div>
+<header><div class="wrap bar">
+  <a class="logo" href="#top">Harbor Point Realty<small>Maple Falls · Since 1998</small></a>
+  <nav class="nav" aria-label="Main"><a href="#homes">Homes for sale</a><a href="#sell">Sell</a><a href="#team">Agents</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Talk to an agent</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-label="Welcome"><div class="wrap">
+  <h1>Homes for sale in Maple Falls &amp; nearby towns</h1>
+  <p>Local agents who know every neighborhood, school and street. Search listings or tell us what you're looking for.</p>
+  <form class="search" id="searchForm" role="search"><label class="sr" for="q">Search by town or ZIP code</label><input id="q" name="q" placeholder="Town or ZIP code"><button class="btn" type="submit">Search</button></form>
+  <p class="searchmsg" id="searchMsg" aria-live="polite"></p>
+</div></section>
+
+<section id="homes"><div class="wrap">
+  <div class="row"><div><h2>Featured homes</h2><p class="lead">A few of our current listings. Sample listings for this demo design.</p></div></div>
+  <div class="listings">
+    <article class="home"><img src="../img/px-186077-md.jpg" alt="Two-story home with a three-car garage at dusk" width="800" height="533" loading="lazy"><span class="tag">New listing</span><h3 class="price">$489,000</h3><p class="addr">18 Shoreline Drive, Maple Falls</p><ul class="meta"><li>4 beds</li><li>3 baths</li><li>2,340 sq ft</li></ul></article>
+    <article class="home"><img src="../img/px-1396132-md.jpg" alt="Single-story home with a green lawn and covered entry" width="800" height="533" loading="lazy"><span class="tag">Open house Sat</span><h3 class="price">$365,000</h3><p class="addr">7 Cedar Grove Lane, Cedar Grove</p><ul class="meta"><li>3 beds</li><li>2 baths</li><li>1,780 sq ft</li></ul></article>
+    <article class="home"><img src="../img/px-7031408-md.jpg" alt="Modern two-story home with wood siding" width="800" height="533" loading="lazy"><span class="tag">Just reduced</span><h3 class="price">$612,500</h3><p class="addr">220 Ridgeview Court, Oak Hollow</p><ul class="meta"><li>4 beds</li><li>3.5 baths</li><li>2,910 sq ft</li></ul></article>
+  </div>
+</div></section>
+
+<section class="sell" id="sell"><div class="wrap split">
+  <img src="../img/px-7512041-md.jpg" alt="Bright, staged living room and kitchen" width="800" height="533" loading="lazy">
+  <div>
+    <h2>Thinking of selling?</h2>
+    <p>Get a free, no-pressure home value report from a local agent. We'll walk you through pricing, timing, and which updates are worth it before you list.</p>
+    <ul class="checks"><li>Professional photos and a virtual tour</li><li>Listed on every major home search site</li><li>Weekly updates while you're on the market</li><li>One local agent from listing to closing</li></ul>
+    <a class="btn" href="#contact">Get my home value</a>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <h2>Our agents</h2>
+  <p class="lead">Sample agents for this demo design.</p>
+  <div class="team">
+    <div class="agent"><h3>Anna Reyes</h3><p>Broker / Owner · 25 years in Maple Falls</p><a href="tel:+15550193344">(555) 019-3344</a></div>
+    <div class="agent"><h3>Michael Kerr</h3><p>Buyer's agent · first-time buyers</p><a href="tel:+15550193345">(555) 019-3345</a></div>
+    <div class="agent"><h3>Jenna Lowe</h3><p>Listing specialist · Cedar Grove &amp; Oak Hollow</p><a href="tel:+15550193346">(555) 019-3346</a></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap split">
+  <div><h2>Let's talk</h2><p class="lead">Call, text or stop by the office. We usually reply within the hour.</p><a class="btn light" href="tel:+15550193344">Call (555) 019-3344</a></div>
+  <dl>
+    <div><dt>Office</dt><dd>220 Harbor Street, Maple Falls</dd></div>
+    <div><dt>Phone</dt><dd><a href="tel:+15550193344">(555) 019-3344</a></dd></div>
+    <div><dt>Email</dt><dd>hello@harborpoint.example</dd></div>
+    <div><dt>Hours</dt><dd>Mon–Sat, 9 am – 6 pm</dd></div>
+  </dl>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Harbor Point Realty · Equal Housing Opportunity</span><span>Website by Beverly Web Studio</span></div></footer>
+<nav class="callbar" aria-label="Quick actions"><a href="tel:+15550193344">Call</a><a href="#contact">Talk to an agent</a></nav>
+<script>
+  document.getElementById('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = document.getElementById('q').value.trim();
+    document.getElementById('searchMsg').textContent = 'Demo: on a real site this searches your live MLS listings' + (q ? ' for "' + q + '"' : '') + '.';
+  });
+</script>
+</body>
+</html>
