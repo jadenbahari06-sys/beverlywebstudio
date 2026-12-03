@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ember &amp; Oak Pizzeria | Wood-fired pizza in Pasadena, CA</title>
-<meta name="description" content="Ember &amp; Oak Pizzeria: wood-fired pizza made by hand in Pasadena, CA. See the menu, build your pie, and call (626) 555-0142 to order.">
+<title>Ember &amp; Oak Pizzeria | Pizza in Pasadena, CA</title>
+<meta name="description" content="Ember &amp; Oak Pizzeria: pizza made to order in Pasadena, CA. See the menu, build your pie, and call (626) 555-0142 to order.">
 <meta name="theme-color" content="#1b1512">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cpath%20d='M32%206%2058%2052Q32%2064%206%2052Z'%20fill='%23f6c33b'%20stroke='%23d7261e'%20stroke-width='5'/%3E%3Ccircle%20cx='32'%20cy='30'%20r='5'%20fill='%23d7261e'/%3E%3Ccircle%20cx='24'%20cy='44'%20r='5'%20fill='%23d7261e'/%3E%3Ccircle%20cx='40'%20cy='45'%20r='5'%20fill='%23d7261e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -164,7 +164,7 @@
 
 <header>
   <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 58 52Q32 64 6 52Z" fill="#f6c33b" stroke="#d7261e" stroke-width="5" stroke-linejoin="round"/><circle cx="32" cy="30" r="5" fill="#d7261e"/><circle cx="24" cy="44" r="5" fill="#d7261e"/><circle cx="40" cy="45" r="5" fill="#d7261e"/></svg>Ember &amp; Oak Pizzeria</a>
-  <nav class="mono" aria-label="Main"><a href="#menu">Menu</a><a href="#build">Build a pie</a><!--if:reviews--><a href="#reviews">Reviews</a><!--/if:reviews--><a href="#visit">Visit</a><a class="pill yel" href="tel:+16265550142">Call (626) 555-0142</a></nav>
+  <nav class="mono" aria-label="Main"><a href="#menu">Menu</a><a href="#build">Build a pie</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a class="pill yel" href="tel:+16265550142">Call (626) 555-0142</a></nav>
 </header>
 <main id="top">
   <section class="hero">
@@ -182,7 +182,7 @@
         <a class="pill red" href="https://www.google.com/maps/search/?api=1&amp;query=Ember%20%26%20Oak%20Pizzeria%20123%20Main%20St%2C%20Pasadena%2C%20CA" target="_blank" rel="noopener">Get directions</a>
         <a class="pill" href="#menu">See the menu ↓</a>
       </div>
-      <!--if:rating--><div class="rating-chip mono"><b>★ 4.8</b> · 312 Google reviews</div><!--/if:rating-->
+      <div class="rating-chip mono"><b>★ 4.8</b> · 312 Google reviews</div>
     </div>
   </section>
   <div class="mq" aria-hidden="true"><div class="marquee"><div class="track"><span>Margherita</span><span>Pepperoni Cup</span><span>Funghi</span><span>Diavola</span><span>Garden</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Margherita</span><span>Pepperoni Cup</span><span>Funghi</span><span>Diavola</span><span>Garden</span><span>Hot &amp; fresh</span><span>Made to order</span></div></div></div>
@@ -230,13 +230,13 @@
 
   <div class="strip"><div class="row"><figure><img src="img/photo-2.jpg" alt="Pizza baking next to the flames" loading="lazy"></figure><figure><img src="img/photo-3.jpg" alt="Wood fire with pizzas" loading="lazy"></figure><figure><img src="img/photo-4.jpg" alt="Fresh pizza on a peel" loading="lazy"></figure><figure><img src="img/photo-5.jpg" alt="Pizzas in the oven" loading="lazy"></figure></div></div>
 
-  <!--if:reviews--><section class="reviews" id="reviews">
+  <section class="reviews" id="reviews">
     <div class="wrap">
       <div class="mono" style="color:var(--red)">What people say</div>
       <div class="score rv"><span class="disp big x3d r">4.8</span><div><div class="stars" role="img" aria-label="4.8 out of 5 stars">★★★★★</div><div class="mono">Rated 4.8 across 312 Google reviews</div></div></div>
       <div class="notes"><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“The crust is unreal. Charred, chewy, and the pepperoni cups up perfectly. Best pizza in town.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Ordered on a Friday night and it was ready in 15 minutes. The basil and fresh mozzarella taste like Italy.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Friendly staff, great prices, and you can watch them stretch the dough. Our new family spot.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure></div>
     </div>
-  </section><!--/if:reviews-->
+  </section>
 
   <section class="visit" id="visit">
     <div class="wrap">
@@ -246,7 +246,7 @@
         <p class="addr">123 Main St, Pasadena, CA</p>
         <div class="btns"><a class="pill yel" href="tel:+16265550142">Call (626) 555-0142</a><a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Ember%20%26%20Oak%20Pizzeria%20123%20Main%20St%2C%20Pasadena%2C%20CA" target="_blank" rel="noopener">Get directions</a></div>
       </div>
-      <!--if:hours--><table class="hours" id="hours"><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday</td><td>11 AM - 9 PM</td></tr><tr><td>Wednesday</td><td>11 AM - 9 PM</td></tr><tr><td>Thursday</td><td>11 AM - 9 PM</td></tr><tr><td>Friday</td><td>11 AM - 11 PM</td></tr><tr><td>Saturday</td><td>11 AM - 11 PM</td></tr><tr><td>Sunday</td><td>12 PM - 8 PM</td></tr></table><!--/if:hours-->
+      <table class="hours" id="hours"><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday</td><td>11 AM - 9 PM</td></tr><tr><td>Wednesday</td><td>11 AM - 9 PM</td></tr><tr><td>Thursday</td><td>11 AM - 9 PM</td></tr><tr><td>Friday</td><td>11 AM - 11 PM</td></tr><tr><td>Saturday</td><td>11 AM - 11 PM</td></tr><tr><td>Sunday</td><td>12 PM - 8 PM</td></tr></table>
     </div>
   </section>
 </main>
