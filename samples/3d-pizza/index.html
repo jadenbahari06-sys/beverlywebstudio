@@ -4,304 +4,298 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ember &amp; Oak Pizzeria | Pizza in Pasadena, CA</title>
-<meta name="description" content="Ember &amp; Oak Pizzeria: pizza made to order in Pasadena, CA. See the menu, build your pie, and call (626) 555-0142 to order.">
-<meta name="theme-color" content="#1b1512">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cpath%20d='M32%206%2058%2052Q32%2064%206%2052Z'%20fill='%23f6c33b'%20stroke='%23d7261e'%20stroke-width='5'/%3E%3Ccircle%20cx='32'%20cy='30'%20r='5'%20fill='%23d7261e'/%3E%3Ccircle%20cx='24'%20cy='44'%20r='5'%20fill='%23d7261e'/%3E%3Ccircle%20cx='40'%20cy='45'%20r='5'%20fill='%23d7261e'/%3E%3C/svg%3E">
+<meta name="description" content="Ember &amp; Oak Pizzeria: pizza made to order in Pasadena, CA. See the menu and call (626) 555-0142 to order.">
+<meta name="theme-color" content="#0d0a08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Ccircle%20cx='32'%20cy='32'%20r='29'%20fill='%23e8b96a'/%3E%3Ccircle%20cx='32'%20cy='32'%20r='23'%20fill='%23f3d68b'/%3E%3Ccircle%20cx='24'%20cy='26'%20r='5'%20fill='%23c2352a'/%3E%3Ccircle%20cx='40'%20cy='30'%20r='5'%20fill='%23c2352a'/%3E%3Ccircle%20cx='31'%20cy='42'%20r='5'%20fill='%23c2352a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --red:#d7261e; --yel:#f6c33b; --cream:#f6efe2; --char:#1b1512; --ink:#231a15; --basil:#1f7a3a; }
+  :root { --bg:#0d0a08; --cream:#f3eadb; --mute:#b9ab98; --tomato:#e4462b; --gold:#f2b84b; --line:rgba(243,234,219,.14); }
   * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { margin:0; background:var(--cream); color:var(--ink); font-family:Inter,system-ui,sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  html { background:var(--bg); }
+  html.lenis, html.lenis body { height:auto; }
+  .lenis.lenis-smooth { scroll-behavior:auto !important; }
+  body { margin:0; color:var(--cream); font-family:Inter,system-ui,sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden; background:radial-gradient(1200px 900px at 50% 30%, #2a1a10 0%, var(--bg) 70%) fixed; }
   a { color:inherit; }
-  img, video { display:block; max-width:100%; }
-  .mono { font-family:'Space Mono',monospace; text-transform:uppercase; letter-spacing:1.5px; font-size:13px; }
-  .disp { font-family:Archivo,sans-serif; font-weight:900; font-stretch:125%; text-transform:uppercase; line-height:.92; letter-spacing:-1px; margin:0; }
-  .x3d { --ex:#8f8574; text-shadow:1px 1px 0 var(--ex),2px 2px 0 var(--ex),3px 3px 0 var(--ex),4px 4px 0 var(--ex),5px 5px 0 var(--ex),6px 6px 0 var(--ex),7px 7px 0 var(--ex),8px 8px 0 var(--ex),14px 18px 28px rgba(0,0,0,.45); }
-  .x3d.y { --ex:#9a6a07; color:var(--yel); }
-  .x3d.r { --ex:#6e0d08; color:var(--red); }
-  .x3d.w { --ex:#9b9182; color:#fff; }
-  .banner { position:relative; z-index:60; background:var(--yel); color:var(--char); text-align:center; font-weight:700; font-size:14px; padding:8px 14px; }
-  header { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px clamp(16px,3vw,36px); background:var(--char); color:#fff; border-bottom:3px solid var(--red); }
-  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; font-family:Archivo,sans-serif; font-weight:900; font-stretch:115%; font-size:19px; text-transform:uppercase; letter-spacing:.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .logo svg { width:30px; height:30px; flex:none; }
-  nav { display:flex; align-items:center; gap:22px; }
-  nav a { text-decoration:none; color:#e9dfd0; }
-  nav a:hover { color:var(--yel); }
-  .pill { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:14px 24px; border-radius:40px; font-weight:800; text-decoration:none; font-size:16px; border:2.5px solid currentColor; background:transparent; color:inherit; cursor:pointer; font-family:inherit; transition:transform .18s, box-shadow .18s; }
-  .pill:hover { transform:translate(-2px,-2px); box-shadow:4px 4px 0 currentColor; }
-  .pill.red { background:var(--red); border-color:var(--red); color:#fff; }
-  .pill.yel { background:var(--yel); border-color:var(--yel); color:var(--char); }
-  nav .pill { padding:8px 16px; font-size:14px; }
-  .hero { position:relative; min-height:calc(100svh - 58px); display:flex; align-items:flex-end; padding:clamp(90px,12vw,150px) clamp(18px,5vw,70px) clamp(50px,7vw,90px); color:#fff; overflow:hidden; background:#120c08; }
-  .hero video, .hero .poster { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.08); }
-  .hero::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(18,12,8,.3),rgba(18,12,8,.12) 38%,rgba(18,12,8,.9)); }
-  .hero-in { position:relative; z-index:2; max-width:1200px; width:100%; }
-  .hero h1 { font-size:clamp(38px,10.2vw,150px); perspective:900px; }
-  .hero h1 .wd { display:inline-block; white-space:nowrap; }
-  .hero h1 .ln { display:block; }
-  .hero h1 .ch { display:inline-block; transform-origin:50% 100%; animation:drop .9s cubic-bezier(.2,.9,.25,1.25) both; }
-  @keyframes drop { from { opacity:0; transform:translateY(-60px) rotateX(80deg); } to { opacity:1; transform:none; } }
-  .hero p.lead { max-width:560px; font-size:clamp(16px,1.6vw,20px); color:#f1e6d6; margin:26px 0; }
+  .serif { font-family:Fraunces,serif; font-optical-sizing:auto; }
+  em { font-style:italic; color:var(--gold); }
+  .grain { position:fixed; inset:-50%; z-index:90; pointer-events:none; opacity:.07; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); animation:grain 1s steps(6) infinite; }
+  @keyframes grain { 0%{transform:translate(0,0)} 20%{transform:translate(-3%,2%)} 40%{transform:translate(2%,-3%)} 60%{transform:translate(-2%,-1%)} 80%{transform:translate(3%,3%)} 100%{transform:translate(0,0)} }
+  .banner { position:relative; z-index:95; background:var(--gold); color:#1a1009; text-align:center; font-weight:600; font-size:14px; padding:8px 14px; }
+  /* loader */
+  #loader { position:fixed; inset:0; z-index:100; background:var(--bg); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px; transition:opacity .8s ease, visibility .8s; }
+  #loader.done { opacity:0; visibility:hidden; }
+  #loader .num { font:italic 800 clamp(64px,12vw,140px)/1 Fraunces,serif; color:var(--gold); }
+  #loader .bar { width:min(320px,60vw); height:2px; background:var(--line); overflow:hidden; }
+  #loader .bar i { display:block; height:100%; width:0; background:var(--gold); transition:width .2s; }
+  #loader .txt { color:var(--mute); font-size:13px; letter-spacing:3px; text-transform:uppercase; }
+  /* header */
+  header { position:fixed; top:0; left:0; right:0; z-index:80; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:20px clamp(18px,4vw,48px); pointer-events:none; }
+  header > * { pointer-events:auto; }
+  .logo { font:italic 800 21px Fraunces,serif; text-decoration:none; letter-spacing:.2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:55vw; }
+  nav { display:flex; gap:26px; align-items:center; font-size:14px; font-weight:600; letter-spacing:.5px; }
+  nav a { text-decoration:none; opacity:.85; } nav a:hover { opacity:1; }
+  .pill { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:14px 24px; border-radius:60px; font-weight:700; font-size:15px; text-decoration:none; border:1px solid var(--line); background:rgba(243,234,219,.06); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); color:var(--cream); cursor:pointer; transition:background .3s, color .3s, border-color .3s; will-change:transform; }
+  .pill:hover { background:var(--cream); color:#120c08; }
+  .pill.hot { background:var(--tomato); border-color:var(--tomato); color:#fff; }
+  .pill.hot:hover { background:#fff; color:var(--tomato); }
+  nav .pill { padding:10px 18px; font-size:14px; }
+  /* hero */
+  #hero { position:relative; height:100svh; overflow:hidden; }
+  #gl { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  .hl { position:absolute; left:0; right:0; text-align:center; pointer-events:none; padding:0 4vw; }
+  .h1 { top:50%; transform:translateY(-50%); }
+  .h1::before { content:''; position:absolute; left:50%; top:50%; width:min(1100px,96vw); height:150%; translate:-50% -50%; z-index:-1; background:radial-gradient(closest-side, rgba(13,10,8,.62), transparent); }
+  .h1 .kick { font-size:13px; letter-spacing:5px; text-transform:uppercase; color:var(--mute); margin:0 0 14px; }
+  .h1 h1 { margin:0; font:900 clamp(56px,13vw,210px)/.86 Fraunces,serif; letter-spacing:-.03em; text-shadow:0 6px 30px rgba(0,0,0,.85), 0 20px 60px rgba(0,0,0,.6); }
+  .h1 h1 .ln { display:block; overflow:hidden; padding:0 .05em .08em; }
+  .h1 h1 .ln > span { display:inline-block; }
+  .h2, .h3 { top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; opacity:0; }
+  .h2 { align-items:flex-start; background:linear-gradient(90deg, rgba(13,10,8,.78), rgba(13,10,8,0) 55%); }
+  .h3 { align-items:flex-end; background:linear-gradient(270deg, rgba(13,10,8,.78), rgba(13,10,8,0) 55%); }
+  .h2 h2, .h3 h2 { margin:0; font:800 clamp(44px,8vw,130px)/.95 Fraunces,serif; letter-spacing:-.02em; text-shadow:0 20px 60px rgba(0,0,0,.7); }
+  .h2 { text-align:left; padding-left:6vw; } .h3 { text-align:right; padding-right:6vw; }
+  .h3 .pill { margin-top:28px; pointer-events:auto; }
+  .cue { position:absolute; left:50%; bottom:28px; translate:-50% 0; font-size:12px; letter-spacing:4px; text-transform:uppercase; color:var(--mute); display:flex; flex-direction:column; align-items:center; gap:10px; }
+  .cue i { width:1px; height:46px; background:linear-gradient(var(--gold),transparent); animation:cue 1.6s ease-in-out infinite; transform-origin:top; }
+  @keyframes cue { 0%{transform:scaleY(0)} 50%{transform:scaleY(1)} 100%{transform:scaleY(1); opacity:0} }
+  .chip { position:absolute; left:clamp(18px,4vw,48px); bottom:28px; font-size:13px; color:var(--mute); }
+  .chip b { color:var(--gold); }
+  /* scroll-scrubbed footage */
+  .seq { position:relative; height:100svh; overflow:hidden; }
+  .seq .split { height:100%; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:clamp(24px,6vw,100px); padding:0 clamp(20px,7vw,120px); }
+  .seq.rev .split { grid-template-columns:auto minmax(0,1fr); }
+  .seq .card { position:relative; height:min(84svh,900px); aspect-ratio:9/16; border-radius:28px; overflow:hidden; box-shadow:0 60px 140px rgba(0,0,0,.65), 0 0 0 1px var(--line); background:#140d09; }
+  .seq canvas { width:100%; height:100%; display:block; }
+  .seq .copy .kick { font-size:13px; letter-spacing:5px; text-transform:uppercase; color:var(--gold); }
+  .seq h2 { margin:14px 0 22px; font:800 clamp(48px,7vw,118px)/.92 Fraunces,serif; letter-spacing:-.02em; }
+  .seq p { max-width:470px; font-size:clamp(16px,1.3vw,19px); color:#d8cbb8; margin:0 0 24px; }
+  .tags { display:flex; flex-wrap:wrap; gap:10px; }
+  .tags span { padding:9px 16px; border:1px solid var(--line); border-radius:40px; font-size:13px; letter-spacing:.5px; }
+  .meter { position:absolute; left:18px; right:18px; bottom:18px; height:3px; border-radius:3px; background:rgba(255,255,255,.18); overflow:hidden; }
+  .meter i { display:block; height:100%; width:0; background:var(--gold); }
+  .reveal .w { display:inline-block; overflow:hidden; vertical-align:top; padding-bottom:.08em; }
+  .reveal .w > span { display:inline-block; }
+  /* horizontal menu */
+  #menu { position:relative; height:100svh; overflow:hidden; display:flex; flex-direction:column; justify-content:center; }
+  #menu .mh { padding:0 clamp(20px,7vw,120px); margin-bottom:34px; display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; }
+  #menu .mh h2 { margin:8px 0 0; font:800 clamp(44px,6vw,96px)/.95 Fraunces,serif; letter-spacing:-.02em; }
+  #menu .mh .kick { font-size:13px; letter-spacing:5px; text-transform:uppercase; color:var(--gold); }
+  .note { color:var(--mute); font-size:14px; max-width:360px; margin:0; }
+  .track { display:flex; gap:28px; padding:0 clamp(20px,7vw,120px); will-change:transform; }
+  .mcard { position:relative; flex:0 0 clamp(270px,26vw,380px); height:min(56svh,520px); border-radius:24px; overflow:hidden; background:#1a120c; box-shadow:0 30px 80px rgba(0,0,0,.5); transform-style:preserve-3d; transition:transform .5s cubic-bezier(.2,.8,.2,1); }
+  .mcard img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.12); transition:transform 1.2s cubic-bezier(.2,.8,.2,1); }
+  .mcard:hover img { transform:scale(1.2); }
+  .mcard::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,transparent 35%,rgba(10,6,4,.92)); }
+  .mcard .in { position:absolute; left:22px; right:22px; bottom:22px; z-index:2; }
+  .mcard .cat { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); }
+  .mcard h3 { margin:6px 0 6px; font:800 30px/1.02 Fraunces,serif; }
+  .mcard p { margin:0; font-size:14px; color:#d8cbb8; }
+  .mcard .price { position:absolute; top:18px; right:18px; z-index:2; padding:8px 14px; border-radius:40px; background:rgba(13,10,8,.7); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); font-weight:700; }
+  .mcard .price:empty { display:none; }
+  /* visit */
+  .hours { width:100%; max-width:420px; border-collapse:collapse; font-size:15px; margin:0 0 26px; }
+  .hours td { padding:9px 0; border-bottom:1px solid var(--line); }
+  .hours td:last-child { text-align:right; color:#d8cbb8; }
+  .hours tr.today td { color:var(--gold); }
+  .addr { font-size:18px; margin:0 0 22px; color:#e8dccb; }
   .btns { display:flex; flex-wrap:wrap; gap:12px; }
-  .hero .kick { color:var(--yel); margin-bottom:18px; display:flex; align-items:center; gap:12px; }
-  .hero .kick::before { content:''; width:36px; height:2px; background:var(--yel); }
-  .rating-chip { margin-top:22px; color:#f1e6d6; }
-  .rating-chip b { color:var(--yel); }
-  .sticker { position:absolute; z-index:3; right:clamp(16px,5vw,70px); top:clamp(24px,6vw,70px); width:clamp(104px,13vw,170px); aspect-ratio:1; border-radius:50%; background:var(--red); color:#fff; display:grid; place-items:center; box-shadow:0 12px 30px rgba(0,0,0,.4); }
-  .sticker svg { position:absolute; inset:0; width:100%; height:100%; animation:spin 14s linear infinite; }
-  .sticker .mid { width:42%; aspect-ratio:1; border-radius:50%; background:var(--yel); display:grid; place-items:center; font:900 clamp(16px,2.1vw,26px) Archivo,sans-serif; color:var(--red); }
-  @keyframes spin { to { transform:rotate(360deg); } }
-  .mq { position:relative; z-index:4; overflow:hidden; margin-top:-40px; padding:22px 0; }
-  .marquee { background:var(--yel); color:var(--char); border-block:3px solid var(--char); transform:rotate(-1.6deg) scale(1.04); overflow:hidden; white-space:nowrap; }
-  .marquee .track { display:inline-flex; gap:34px; padding:14px 0; animation:slide 26s linear infinite; font-family:Archivo,sans-serif; font-weight:900; font-stretch:120%; font-size:clamp(18px,2.2vw,28px); text-transform:uppercase; }
-  .marquee .track span::after { content:'\2605'; margin-left:34px; color:var(--red); }
-  @keyframes slide { to { transform:translateX(-50%); } }
-  section { position:relative; padding:clamp(80px,10vw,140px) clamp(18px,5vw,70px); }
-  .wrap { max-width:1200px; margin:0 auto; }
-  .about .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(30px,6vw,90px); align-items:center; }
-  .frame { position:relative; }
-  .frame .ph { border:6px solid var(--char); border-radius:22px; overflow:hidden; box-shadow:14px 14px 0 var(--red); aspect-ratio:4/5; }
-  .frame .ph img { width:100%; height:100%; object-fit:cover; transform:scale(1.12); }
-  .frame canvas.pz { position:absolute; right:-14%; bottom:-16%; width:70%; aspect-ratio:1; pointer-events:none; }
-  .dot { position:absolute; border-radius:50%; display:grid; place-items:center; box-shadow:0 8px 18px rgba(0,0,0,.25); }
-  .dot.basil { left:-26px; top:12%; width:64px; height:64px; background:var(--basil); }
-  .dot.tom { left:18%; top:-28px; width:54px; height:54px; background:var(--red); border:5px solid #f08a6f; }
-  .about h2 { font-size:clamp(44px,6.4vw,96px); color:var(--char); }
-  .about h2 .r { color:var(--red); }
-  .about p { font-size:17px; color:#4b3f37; max-width:520px; }
-  .tags { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
-  .tags span { padding:8px 16px; border:2px solid var(--char); border-radius:30px; font-family:'Space Mono',monospace; font-size:13px; text-transform:uppercase; }
-  .tags span:first-child { background:var(--yel); }
-  .menu { background:var(--red); color:#fff; overflow:hidden; }
-  .menu::before { content:''; position:absolute; inset:0; opacity:.13; background:repeating-conic-gradient(#fff 0 25%,transparent 0 50%) 0 0/56px 56px; }
-  .menu .wrap { position:relative; }
-  .menu h2 { font-size:clamp(38px,6.6vw,100px); }
-  .menu .x3d.w { --ex:#7a120c; } .menu .x3d.y { --ex:#7a4a00; }
-  .tabs { display:flex; flex-wrap:wrap; gap:10px; margin:34px 0 30px; }
-  .tabs button { padding:10px 20px; border-radius:30px; border:2.5px solid #fff; background:none; color:#fff; font:700 15px 'Space Mono',monospace; text-transform:uppercase; cursor:pointer; }
-  .tabs button[aria-selected="true"] { background:var(--yel); border-color:var(--yel); color:var(--char); }
-  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:26px; perspective:1200px; }
-  .card { position:relative; background:var(--cream); color:var(--char); border-radius:16px; padding:22px 20px 20px; border:3px solid var(--char); box-shadow:8px 8px 0 var(--char); transition:transform .25s; animation:cardIn .6s cubic-bezier(.2,.9,.25,1.2) both; }
-  .card:nth-child(2n) { rotate:1.2deg; } .card:nth-child(3n) { rotate:-1.4deg; }
-  .card:hover { transform:translateY(-6px); }
-  .card .n { font:700 13px 'Space Mono',monospace; color:var(--red); }
-  .card h3 { font-family:Archivo,sans-serif; font-weight:900; font-stretch:115%; text-transform:uppercase; font-size:22px; line-height:1.05; margin:8px 0 10px; padding-right:40px; }
-  .card p { margin:0; font-size:15px; color:#5c5048; }
-  .card .price { position:absolute; right:-12px; top:-14px; min-width:60px; height:60px; padding:0 6px; border-radius:50%; background:var(--yel); border:3px solid var(--char); display:grid; place-items:center; font:900 17px Archivo,sans-serif; rotate:8deg; }
-  .card .price:empty { display:none; }
-  .card:nth-child(1) { animation-delay:.02s } .card:nth-child(2) { animation-delay:.08s } .card:nth-child(3) { animation-delay:.14s } .card:nth-child(4) { animation-delay:.2s } .card:nth-child(5) { animation-delay:.26s }
-  @keyframes cardIn { from { opacity:0; transform:translateY(40px) rotateX(-35deg); } }
-  .note { margin:26px 0 0; color:#ffe1d6; }
-  .build { background:var(--char); color:#fff; }
-  .build .wrap { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:clamp(20px,5vw,70px); align-items:center; }
-  .build canvas { width:100%; aspect-ratio:1; display:block; cursor:grab; touch-action:pan-y; }
-  .build h2 { font-size:clamp(40px,5.6vw,84px); }
-  .tops { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:24px 0; }
-  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:13px 15px; border-radius:14px; background:rgba(255,255,255,.06); border:2px solid rgba(255,255,255,.14); color:#fff; font:600 15px Inter,sans-serif; cursor:pointer; text-align:left; transition:transform .15s, border-color .15s, background .15s; }
-  .top:hover { transform:translateY(-2px); }
-  .top[aria-pressed="true"] { border-color:var(--yel); background:rgba(246,195,59,.14); }
-  .top i { width:14px; height:14px; border-radius:50%; display:inline-block; margin-right:10px; vertical-align:-2px; box-shadow:0 0 0 2px rgba(255,255,255,.3); }
-  .top small { color:#bfb3a5; font-family:'Space Mono',monospace; }
-  .sizes { display:flex; gap:8px; margin-top:14px; }
-  .sizes button { padding:8px 16px; border-radius:20px; border:2px solid rgba(255,255,255,.25); background:none; color:#fff; font:700 14px 'Space Mono',monospace; cursor:pointer; }
-  .sizes button[aria-pressed="true"] { background:#fff; color:var(--char); }
-  .total { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
-  .total .price { font:900 54px Archivo,sans-serif; font-stretch:110%; color:var(--yel); line-height:1; }
-  .hintline { color:#bfb3a5; margin-top:14px; }
-  .strip { background:var(--cream); padding:clamp(70px,9vw,120px) 0; overflow:hidden; }
-  .strip .row { display:flex; gap:clamp(14px,2vw,26px); justify-content:center; will-change:transform; }
-  .strip figure { margin:0; flex:0 0 clamp(200px,24vw,340px); background:#fff; padding:12px 12px 44px; border:2px solid var(--char); box-shadow:8px 8px 0 var(--char); }
-  .strip figure:nth-child(odd) { rotate:-3deg; } .strip figure:nth-child(even) { rotate:2.5deg; translate:0 26px; }
-  .strip img { width:100%; aspect-ratio:1; object-fit:cover; }
-  .reviews { padding-top:20px; }
-  .score { display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-top:10px; }
-  .score .big { font-size:clamp(96px,14vw,200px); }
-  .score .stars { color:var(--red); font-size:30px; letter-spacing:4px; }
-  .notes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:30px; margin-top:44px; }
-  .pad { position:relative; padding:46px 26px 22px; border:2px solid var(--char); box-shadow:8px 8px 0 var(--char); background:#fff; }
-  .pad::before { content:''; position:absolute; left:16px; right:16px; top:14px; height:12px; background:radial-gradient(circle,var(--char) 3.5px,transparent 4.5px) 0 0/22px 12px repeat-x; }
-  .pad:nth-child(1) { background:var(--yel); rotate:-2deg; } .pad:nth-child(2) { rotate:1.5deg; translate:0 18px; } .pad:nth-child(3) { background:#dce6ff; rotate:-1deg; }
-  .pad p { margin:0 0 16px; font-size:17px; }
-  .pad small { display:flex; justify-content:space-between; gap:10px; border-top:1.5px solid rgba(0,0,0,.25); padding-top:10px; }
-  .visit { background:var(--basil); color:#fff; }
-  .visit .wrap { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(30px,6vw,90px); align-items:start; }
-  .visit h2 { font-size:clamp(46px,7vw,110px); }
-  .visit .x3d.w { --ex:#0d4220; } .visit .x3d.y { --ex:#6b4a00; }
-  .hours { width:100%; border-collapse:collapse; font-family:'Space Mono',monospace; font-size:14px; }
-  .hours td { padding:10px 0; border-bottom:1.5px dashed rgba(255,255,255,.35); text-transform:uppercase; }
-  .hours td:last-child { text-align:right; }
-  .hours tr.today td { color:var(--yel); font-weight:700; }
-  .addr { font-size:18px; margin:22px 0; }
-  footer { background:var(--char); color:#cdbfae; padding:60px clamp(18px,5vw,70px) 120px; overflow:hidden; }
-  footer .word { font-family:Archivo,sans-serif; font-weight:900; font-stretch:125%; text-transform:uppercase; font-size:clamp(40px,9vw,140px); line-height:.9; color:var(--red); overflow-wrap:anywhere; }
-  footer p { margin:22px 0 0; font-size:14px; }
-  .rv { opacity:0; transform:translateY(50px); transition:opacity .9s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
-  .rv.in { opacity:1; transform:none; }
+  /* reviews */
+  #reviews { padding:clamp(90px,12vw,160px) 0; overflow:hidden; }
+  #reviews h2 { margin:0 0 40px; padding:0 clamp(20px,7vw,120px); font:800 clamp(44px,6vw,96px)/.95 Fraunces,serif; }
+  .notes { display:flex; gap:24px; width:max-content; animation:marq 50s linear infinite; }
+  .notes:hover { animation-play-state:paused; }
+  .pad { flex:0 0 420px; margin:0; padding:30px 30px 24px; border-radius:24px; border:1px solid var(--line); background:rgba(243,234,219,.04); }
+  .pad blockquote { margin:0; } .pad p { margin:0 0 18px; font:500 21px/1.4 Fraunces,serif; }
+  .pad small { display:flex; justify-content:space-between; color:var(--mute); font-size:14px; }
+  .pad small span:last-child { color:var(--gold); letter-spacing:2px; }
+  @keyframes marq { to { transform:translateX(-50%); } }
+  footer { padding:clamp(80px,10vw,140px) clamp(20px,7vw,120px) 120px; border-top:1px solid var(--line); }
+  footer .word { font:italic 900 clamp(52px,12vw,200px)/.85 Fraunces,serif; letter-spacing:-.03em; overflow-wrap:anywhere; }
+  footer .row { display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-top:40px; color:var(--mute); font-size:14px; }
+  /* cursor */
+  .cur, .cur2 { position:fixed; left:0; top:0; z-index:99; pointer-events:none; border-radius:50%; mix-blend-mode:difference; }
+  .cur { width:8px; height:8px; margin:-4px; background:#fff; }
+  .cur2 { width:44px; height:44px; margin:-22px; border:1px solid #fff; transition:width .3s, height .3s, margin .3s; }
+  .cur2.big { width:84px; height:84px; margin:-42px; }
+  @media (pointer:coarse) { .cur, .cur2 { display:none; } }
   .callbar { display:none; }
   @media (max-width:860px) {
     nav a:not(.pill), nav .pill { display:none; }
-    .about .wrap, .build .wrap, .visit .wrap, .notes { grid-template-columns:minmax(0,1fr); }
-    .frame { margin:0 20px 60px 10px; }
-    .frame canvas.pz { right:-18px; width:64%; }
-    .tops { grid-template-columns:minmax(0,1fr); }
-    .strip .row { justify-content:flex-start; }
-    .sticker { top:16px; right:14px; }
-    .callbar { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:70; gap:10px; }
+    .h1 { top:13svh; transform:none; } .h1 h1 { font-size:clamp(50px,15vw,84px); }
+    .h2, .h3 { justify-content:flex-start; padding-top:15svh; align-items:flex-start; text-align:left; background:linear-gradient(180deg, rgba(13,10,8,.85), rgba(13,10,8,0) 45%); }
+    .h2 { padding-left:5vw; } .h3 { padding:15svh 5vw 0; }
+    .seq .split, .seq.rev .split { display:block; padding:0; }
+    .seq .card { position:absolute; inset:0; height:100%; width:100%; aspect-ratio:auto; border-radius:0; box-shadow:none; }
+    .seq .copy { position:absolute; left:0; right:0; bottom:0; z-index:2; padding:120px 20px 100px; background:linear-gradient(transparent,rgba(13,10,8,.94) 38%); }
+    .seq h2 { font-size:clamp(44px,12vw,64px); }
+    .meter { display:none; }
+    .mcard { flex-basis:78vw; height:62svh; }
+    .pad { flex-basis:300px; }
+    .callbar { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:85; gap:10px; }
     .callbar a { flex:1; }
-    .callbar .pill:not(.red) { background:var(--char); color:#fff; border-color:var(--char); }
+    .chip { display:none; }
   }
-  @media (prefers-reduced-motion:reduce) {
-    .rv { opacity:1; transform:none; transition:none; }
-    .hero h1 .ch, .card, .marquee .track, .sticker svg { animation:none; }
-    .hero video { display:none; }
-  }
+  @media (prefers-reduced-motion:reduce) { .grain, .notes, .cue i { animation:none; } }
 </style>
 </head>
 <body>
 
+<div id="loader" aria-hidden="true"><div class="num" id="ldn">0</div><div class="bar"><i id="ldb"></i></div><div class="txt">Firing up the oven</div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"></div><div class="cur2" aria-hidden="true"></div>
 <header>
-  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 58 52Q32 64 6 52Z" fill="#f6c33b" stroke="#d7261e" stroke-width="5" stroke-linejoin="round"/><circle cx="32" cy="30" r="5" fill="#d7261e"/><circle cx="24" cy="44" r="5" fill="#d7261e"/><circle cx="40" cy="45" r="5" fill="#d7261e"/></svg>Ember &amp; Oak Pizzeria</a>
-  <nav class="mono" aria-label="Main"><a href="#menu">Menu</a><a href="#build">Build a pie</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a class="pill yel" href="tel:+16265550142">Call (626) 555-0142</a></nav>
+  <a class="logo" href="#top">Ember &amp; Oak Pizzeria</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#visit">Visit</a><a class="pill hot mag" href="tel:+16265550142">Call (626) 555-0142</a></nav>
 </header>
 <main id="top">
-  <section class="hero">
-    <img class="poster" src="video/hero.jpg" alt="">
-    <video autoplay muted loop playsinline preload="auto" poster="video/hero.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
-    <div class="sticker" aria-hidden="true">
-      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text fill="#fff" font-family="Space Mono, monospace" font-size="16" font-weight="700"><textPath href="#circ" textLength="462" lengthAdjust="spacing">HAND-STRETCHED · FIRED AT 900° · MADE TO ORDER · </textPath></text></svg>
-      <div class="mid">900°</div>
-    </div>
-    <div class="hero-in">
-      <div class="kick mono">Wood-fired · Pasadena, CA</div>
-      <h1 class="disp" id="h1"><span class="ln x3d w">Wood-fired</span><span class="ln x3d y">pizza.</span></h1>
-      <p class="lead">Neapolitan-style pies baked at 900° in a wood-fired oven. Dough rested 48 hours, sauce from San Marzano tomatoes, ready in 90 seconds.</p>
-      <div class="btns">
-        <a class="pill red" href="https://www.google.com/maps/search/?api=1&amp;query=Ember%20%26%20Oak%20Pizzeria%20123%20Main%20St%2C%20Pasadena%2C%20CA" target="_blank" rel="noopener">Get directions</a>
-        <a class="pill" href="#menu">See the menu ↓</a>
+  <section id="hero" aria-label="Ember &amp; Oak Pizzeria">
+    <canvas id="gl" role="img" aria-label="A pizza in 3D. Scroll and a slice lifts out."></canvas>
+    <div class="hl h1"><p class="kick">Wood-fired · Pasadena, CA</p><h1><span class="ln"><span>Ember &amp; Oak</span></span><span class="ln"><span><em>Pizzeria.</em></span></span></h1></div>
+    <div class="hl h2"><h2>Hot oven.<br><em>Honest dough.</em></h2></div>
+    <div class="hl h3"><h2>Worth<br><em>the pull.</em></h2><a class="pill hot mag" href="#menu">See the menu</a></div>
+    <div class="cue" aria-hidden="true">Scroll<i></i></div>
+    <div class="chip"><b>★ 4.8</b> · 312 Google reviews</div>
+  </section>
+
+  <section class="seq" id="pull" aria-label="Cheese pull">
+    <div class="split">
+      <div class="copy">
+        <div class="kick">Fresh out of the oven</div>
+        <h2 class="reveal">Stretch the <em>moment.</em></h2>
+        <p>Ember &amp; Oak is a neighborhood pizzeria in Pasadena. Dough rests for 48 hours, the oven runs at 900°, and every pie is out in about 90 seconds. Grab a seat at the counter or call ahead for takeout.</p>
+        <div class="tags"><span>Dine in</span><span>Takeout</span><span>Catering</span><span>Vegan cheese</span></div>
       </div>
-      <div class="rating-chip mono"><b>★ 4.8</b> · 312 Google reviews</div>
-    </div>
-  </section>
-  <div class="mq" aria-hidden="true"><div class="marquee"><div class="track"><span>Margherita</span><span>Pepperoni Cup</span><span>Funghi</span><span>Diavola</span><span>Garden</span><span>Hot &amp; fresh</span><span>Made to order</span><span>Margherita</span><span>Pepperoni Cup</span><span>Funghi</span><span>Diavola</span><span>Garden</span><span>Hot &amp; fresh</span><span>Made to order</span></div></div></div>
-
-  <section class="about">
-    <div class="wrap">
-      <div class="frame rv">
-        <div class="ph"><img src="img/photo-1.jpg" alt="Pizza coming out of a brick oven" data-speed="-0.06"></div>
-        <canvas class="pz" id="pz-about" aria-hidden="true"></canvas>
-        <div class="dot basil" data-speed="0.12" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2C6 7 6 15 12 22c6-7 6-15 0-20z" fill="#5fc46b"/><path d="M12 4v17" stroke="#1f7a3a" stroke-width="1.5"/></svg></div>
-        <div class="dot tom" data-speed="0.2" aria-hidden="true"></div>
-      </div>
-      <div>
-        <div class="mono rv" style="color:var(--red)">The oven</div>
-        <h2 class="disp rv">Hot oven.<br><span class="r">Honest dough.</span></h2>
-        <p class="rv">Ember &amp; Oak is a neighborhood pizzeria in Pasadena. Dough rests for 48 hours, the oven runs at 900°, and every pie is out in about 90 seconds. Grab a seat at the counter or call ahead for takeout.</p>
-        <div class="tags rv"><span>Dine in</span><span>Takeout</span><span>Catering</span><span>Vegan cheese</span></div>
-      </div>
+      <div class="card"><canvas id="cvPull" role="img" aria-label="A slice of pizza lifted with stretchy cheese"></canvas><div class="meter"><i></i></div></div>
     </div>
   </section>
 
-  <section class="menu" id="menu">
-    <div class="wrap">
-      <div class="mono rv" style="color:var(--yel)">The menu</div>
-      <h2 class="disp rv"><span class="x3d w">What's coming</span><br><span class="x3d y">out of the oven</span></h2>
-      <div class="tabs" role="tablist" id="tabs"></div>
-      <div class="cards" id="cards"></div>
-      
-    </div>
+  <section id="menu" aria-label="Menu">
+    <div class="mh"><div><div class="kick">The menu</div><h2 class="reveal">Straight from <em>the oven.</em></h2></div></div>
+    <div class="track" id="track"></div>
   </section>
 
-  <section class="build" id="build">
-    <div class="wrap">
-      <canvas id="pz-build" role="img" aria-label="3D pizza. Drag to spin it."></canvas>
-      <div>
-        <div class="mono" style="color:var(--yel)">Play with your food</div>
-        <h2 class="disp"><span class="x3d w">Build</span> <span class="x3d y">your pie.</span></h2>
-        <div class="sizes" role="group" aria-label="Size"><button type="button" data-size="12" aria-pressed="false">12"</button><button type="button" data-size="14" aria-pressed="true">14"</button><button type="button" data-size="18" aria-pressed="false">18"</button></div>
-        <div class="tops" id="tops"></div>
-        <div class="total"><div><div class="mono" style="color:#bfb3a5">Your pizza</div><div class="price" id="price">$0</div></div><a class="pill yel" href="tel:+16265550142">Call to order</a></div>
-        <div class="hintline mono">Tap a topping. Drag the pizza.</div>
-      </div>
-    </div>
-  </section>
-
-  <div class="strip"><div class="row"><figure><img src="img/photo-2.jpg" alt="Pizza baking next to the flames" loading="lazy"></figure><figure><img src="img/photo-3.jpg" alt="Wood fire with pizzas" loading="lazy"></figure><figure><img src="img/photo-4.jpg" alt="Fresh pizza on a peel" loading="lazy"></figure><figure><img src="img/photo-5.jpg" alt="Pizzas in the oven" loading="lazy"></figure></div></div>
-
-  <section class="reviews" id="reviews">
-    <div class="wrap">
-      <div class="mono" style="color:var(--red)">What people say</div>
-      <div class="score rv"><span class="disp big x3d r">4.8</span><div><div class="stars" role="img" aria-label="4.8 out of 5 stars">★★★★★</div><div class="mono">Rated 4.8 across 312 Google reviews</div></div></div>
-      <div class="notes"><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“The crust is unreal. Charred, chewy, and the pepperoni cups up perfectly. Best pizza in town.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Ordered on a Friday night and it was ready in 15 minutes. The basil and fresh mozzarella taste like Italy.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Friendly staff, great prices, and you can watch them stretch the dough. Our new family spot.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure></div>
-    </div>
-  </section>
-
-  <section class="visit" id="visit">
-    <div class="wrap">
-      <div>
-        <div class="mono" style="color:var(--yel)">Come hungry</div>
-        <h2 class="disp"><span class="x3d w">Hot out</span><br><span class="x3d y">the oven.</span></h2>
+  <section class="seq rev" id="visit" aria-label="Visit">
+    <div class="split">
+      <div class="card"><canvas id="cvSlice" role="img" aria-label="A slice being pulled from a pizza on a wooden board"></canvas><div class="meter"><i></i></div></div>
+      <div class="copy">
+        <div class="kick">Come hungry</div>
+        <h2 class="reveal">Grab <em>a slice.</em></h2>
         <p class="addr">123 Main St, Pasadena, CA</p>
-        <div class="btns"><a class="pill yel" href="tel:+16265550142">Call (626) 555-0142</a><a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Ember%20%26%20Oak%20Pizzeria%20123%20Main%20St%2C%20Pasadena%2C%20CA" target="_blank" rel="noopener">Get directions</a></div>
+        <table class="hours" id="hours"><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday</td><td>11 AM - 9 PM</td></tr><tr><td>Wednesday</td><td>11 AM - 9 PM</td></tr><tr><td>Thursday</td><td>11 AM - 9 PM</td></tr><tr><td>Friday</td><td>11 AM - 11 PM</td></tr><tr><td>Saturday</td><td>11 AM - 11 PM</td></tr><tr><td>Sunday</td><td>12 PM - 8 PM</td></tr></table>
+        <div class="btns"><a class="pill hot mag" href="tel:+16265550142">Call (626) 555-0142</a><a class="pill mag" href="https://www.google.com/maps/search/?api=1&amp;query=Ember%20%26%20Oak%20Pizzeria%20123%20Main%20St%2C%20Pasadena%2C%20CA" target="_blank" rel="noopener">Get directions</a></div>
       </div>
-      <table class="hours" id="hours"><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday</td><td>11 AM - 9 PM</td></tr><tr><td>Wednesday</td><td>11 AM - 9 PM</td></tr><tr><td>Thursday</td><td>11 AM - 9 PM</td></tr><tr><td>Friday</td><td>11 AM - 11 PM</td></tr><tr><td>Saturday</td><td>11 AM - 11 PM</td></tr><tr><td>Sunday</td><td>12 PM - 8 PM</td></tr></table>
     </div>
   </section>
+
+  <section id="reviews" aria-label="Reviews"><h2 class="reveal">People <em>love it.</em></h2><div class="notes"><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“The crust is unreal. Charred, chewy, and the pepperoni cups up perfectly. Best pizza in town.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Ordered on a Friday night and it was ready in 15 minutes. The basil and fresh mozzarella taste like Italy.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Friendly staff, great prices, and you can watch them stretch the dough. Our new family spot.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“The crust is unreal. Charred, chewy, and the pepperoni cups up perfectly. Best pizza in town.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Ordered on a Friday night and it was ready in 15 minutes. The basil and fresh mozzarella taste like Italy.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure><figure class="pad" style="margin:0"><blockquote style="margin:0"><p>“Friendly staff, great prices, and you can watch them stretch the dough. Our new family spot.”</p></blockquote><small class="mono"><span>Sample review</span><span>★★★★★</span></small></figure></div></section>
 </main>
-<footer><div class="word">Ember &amp; Oak Pizzeria</div><p>© 2026 Ember &amp; Oak Pizzeria · 123 Main St, Pasadena, CA · Website by Beverly Web Studio</p></footer>
-<div class="callbar"><a class="pill red" href="tel:+16265550142">Call to order</a><a class="pill" href="#menu">Menu</a></div>
+<footer><div class="word">Ember &amp; Oak Pizzeria</div><div class="row"><span>123 Main St, Pasadena, CA · <a href="tel:+16265550142">(626) 555-0142</a></span><span>© 2026 Ember &amp; Oak Pizzeria · Website by Beverly Web Studio</span></div></footer>
+<div class="callbar"><a class="pill hot" href="tel:+16265550142">Call to order</a><a class="pill" href="#menu">Menu</a></div>
 
 <script type="application/json" id="menu-data">[{"name":"Pizzas","items":[{"name":"Margherita","price":"$15","desc":"San Marzano tomato, fresh mozzarella, basil, olive oil"},{"name":"Pepperoni Cup","price":"$17","desc":"Cup-and-char pepperoni, mozzarella, hot honey"},{"name":"Funghi","price":"$17","desc":"Roasted mushrooms, garlic, thyme, fontina"},{"name":"Diavola","price":"$18","desc":"Spicy salami, chili, black olives, oregano"},{"name":"Garden","price":"$16","desc":"Peppers, red onion, olives, basil"}]},{"name":"Starters","items":[{"name":"Garlic Knots","price":"$7","desc":"Six knots, garlic butter, parmesan"},{"name":"Burrata","price":"$12","desc":"Cherry tomatoes, basil, warm bread"},{"name":"Caesar Salad","price":"$10","desc":"Romaine, croutons, shaved parmesan"}]},{"name":"Drinks","items":[{"name":"Italian Soda","price":"$4","desc":"Blood orange or lemon"},{"name":"Fountain Drinks","price":"$3","desc":"Free refills"}]}]</script>
+<script type="application/json" id="photo-data">["img/photo-1.jpg","img/photo-2.jpg","img/photo-3.jpg","img/photo-4.jpg","img/photo-5.jpg","img/photo-6.jpg"]</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
 <script>
 (function () {
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  var h1 = document.getElementById('h1'), k = 0;
-  Array.prototype.forEach.call(h1.querySelectorAll('.ln'), function (ln) {
-    ln.innerHTML = ln.textContent.split(' ').map(function (w) { return '<span class="wd">' + w.split('').map(function (c) { return '<span class="ch" style="animation-delay:' + (0.15 + (k++) * 0.045).toFixed(3) + 's">' + esc(c) + '</span>'; }).join('') + '</span>'; }).join(' ');
-  });
-  var menu = JSON.parse(document.getElementById('menu-data').textContent), tabs = document.getElementById('tabs'), cards = document.getElementById('cards');
-  function show(i) {
-    Array.prototype.forEach.call(tabs.children, function (b, j) { b.setAttribute('aria-selected', String(i === j)); });
-    cards.innerHTML = menu[i].items.map(function (it, j) { return '<article class="card"><span class="price">' + esc(it.price || '') + '</span><div class="n">No. ' + String(j + 1).padStart(2, '0') + '</div><h3>' + esc(it.name) + '</h3><p>' + esc(it.desc || '') + '</p></article>'; }).join('');
-  }
-  menu.forEach(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = c.name; b.onclick = function () { show(i); }; tabs.appendChild(b); });
-  if (menu.length) show(0);
-  var TOPS = [
-    { id: 'pepperoni', label: 'Pepperoni', price: 2.5, color: '#b3261e', on: true },
-    { id: 'mushroom', label: 'Mushrooms', price: 2, color: '#cdb89c', on: false },
-    { id: 'olive', label: 'Black olives', price: 1.5, color: '#111', on: false },
-    { id: 'pepper', label: 'Green peppers', price: 1.5, color: '#3f8f2f', on: false },
-    { id: 'basil', label: 'Fresh basil', price: 1, color: '#2f6b2a', on: true },
-    { id: 'onion', label: 'Red onion', price: 1, color: '#a8467a', on: false }
-  ];
-  var BASE = { 12: 14, 14: 17, 18: 22 }, size = 14, wrap = document.getElementById('tops'), price = document.getElementById('price');
-  window.pizzaTops = {};
-  function total() { var t = BASE[size]; TOPS.forEach(function (x) { if (x.on) t += x.price * (size === 18 ? 1.5 : 1); }); price.textContent = '$' + t.toFixed(2).replace(/\.00$/, ''); }
-  TOPS.forEach(function (x) {
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'top'; b.setAttribute('aria-pressed', String(x.on));
-    b.innerHTML = '<span><i style="background:' + x.color + '"></i>' + x.label + '</span><small>+$' + x.price.toFixed(2) + '</small>';
-    b.onclick = function () { x.on = !x.on; b.setAttribute('aria-pressed', String(x.on)); window.pizzaTops[x.id] = x.on; total(); document.dispatchEvent(new CustomEvent('toppings')); };
-    window.pizzaTops[x.id] = x.on; wrap.appendChild(b);
-  });
-  Array.prototype.forEach.call(document.querySelectorAll('[data-size]'), function (b) { b.onclick = function () { size = +b.dataset.size; Array.prototype.forEach.call(document.querySelectorAll('[data-size]'), function (o) { o.setAttribute('aria-pressed', String(o === b)); }); total(); document.dispatchEvent(new CustomEvent('size', { detail: size })); }; });
-  total();
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, phone = innerWidth < 860;
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  // ---- menu cards (horizontal) ----
+  var menu = JSON.parse(document.getElementById('menu-data').textContent), photos = JSON.parse(document.getElementById('photo-data').textContent), k = 0;
+  document.getElementById('track').innerHTML = menu.map(function (c) { return c.items.map(function (it) {
+    var img = photos.length ? photos[(k++) % photos.length] : '';
+    return '<article class="mcard"><img src="' + esc(img) + '" alt="" loading="lazy"><span class="price">' + esc(it.price || '') + '</span><div class="in"><div class="cat">' + esc(c.name) + '</div><h3>' + esc(it.name) + '</h3><p>' + esc(it.desc || '') + '</p></div></article>';
+  }).join(''); }).join('');
   var rows = document.querySelectorAll('#hours tr'); if (rows.length === 7) rows[(new Date().getDay() + 6) % 7].className = 'today';
-  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
-  Array.prototype.forEach.call(document.querySelectorAll('.rv'), function (el) { io.observe(el); });
-  var par = Array.prototype.slice.call(document.querySelectorAll('[data-speed]')), strip = document.querySelector('.strip .row'), mx = 0, my = 0;
-  addEventListener('pointermove', function (e) { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
-  function tick() {
-    if (!reduce) {
-      par.forEach(function (el) { var r = el.parentNode.getBoundingClientRect(), c = r.top + r.height / 2 - innerHeight / 2; el.style.transform = 'translate3d(0,' + (c * +el.dataset.speed).toFixed(1) + 'px,0)' + (el.tagName === 'IMG' ? ' scale(1.12)' : ''); });
-      if (strip) { var sr = strip.getBoundingClientRect(); strip.style.transform = 'translate3d(' + ((sr.top - innerHeight / 2) * 0.3).toFixed(1) + 'px,0,0)'; }
-      if (scrollY < innerHeight * 1.2) h1.style.transform = 'rotateX(' + (my * -10).toFixed(2) + 'deg) rotateY(' + (mx * 14).toFixed(2) + 'deg)';
+  // ---- word reveal markup ----
+  document.querySelectorAll('.reveal').forEach(function (el) {
+    var walk = function (node) { Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+      if (n.nodeType === 3) { var f = document.createDocumentFragment(); n.textContent.split(/(\s+)/).forEach(function (w) { if (!w) return; if (/^\s+$/.test(w)) { f.appendChild(document.createTextNode(w)); return; } var o = document.createElement('span'); o.className = 'w'; var i = document.createElement('span'); i.textContent = w; o.appendChild(i); f.appendChild(o); }); n.replaceWith(f); }
+      else if (n.nodeType === 1 && n.tagName !== 'BR') walk(n); }); };
+    walk(el);
+  });
+
+  // ---- frame sequences (scroll-scrubbed real footage) ----
+  function sequence(dir, count, canvas) {
+    var imgs = new Array(count), ctx = canvas.getContext('2d'), last = -1, want = 0;
+    function src(i) { return 'assets/' + dir + '/' + String(i + 1).padStart(3, '0') + '.webp'; }
+    function nearest(i) { for (var d = 0; d < count; d++) { if (imgs[i - d] && imgs[i - d].complete && imgs[i - d].naturalWidth) return imgs[i - d]; if (imgs[i + d] && imgs[i + d].complete && imgs[i + d].naturalWidth) return imgs[i + d]; } return null; }
+    function draw(i) {
+      var im = nearest(i); if (!im) return;
+      var w = canvas.clientWidth, h = canvas.clientHeight, dpr = Math.min(devicePixelRatio, 2);
+      if (canvas.width !== Math.round(w * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); last = -1; }
+      var s = Math.max(canvas.width / im.naturalWidth, canvas.height / im.naturalHeight), dw = im.naturalWidth * s, dh = im.naturalHeight * s;
+      ctx.drawImage(im, (canvas.width - dw) / 2, (canvas.height - dh) / 2, dw, dh);
     }
-    requestAnimationFrame(tick);
+    function load(order) { return order.map(function (i) { return new Promise(function (res) { var im = new Image(); im.decoding = 'async'; im.onload = im.onerror = function () { res(); if (i === want) draw(want); }; im.src = src(i); imgs[i] = im; }); }); }
+    // load every 4th frame first (fast start), then fill in the rest
+    var first = [], rest = []; for (var i = 0; i < count; i++) (i % 4 === 0 ? first : rest).push(i);
+    return { first: function () { return load(first); }, rest: function () { return load(rest); }, set: function (p) { var i = Math.min(count - 1, Math.max(0, Math.round(p * (count - 1)))); want = i; if (i !== last) { last = i; draw(i); } }, draw: function () { last = -1; draw(want); } };
   }
-  requestAnimationFrame(tick);
+  var pull = sequence('pull', 98, document.getElementById('cvPull'));
+  var slice = sequence('slice', 77, document.getElementById('cvSlice'));
+  addEventListener('resize', function () { pull.draw(); slice.draw(); });
+
+  // ---- loader: texture + first frames, then the show starts ----
+  var ldn = document.getElementById('ldn'), ldb = document.getElementById('ldb');
+  var tasks = [].concat(pull.first(), slice.first(), [new Promise(function (r) { window.__pizzaReady = r; setTimeout(r, 9000); })]);
+  var done = 0; tasks.forEach(function (t) { t.then(function () { done++; var pct = Math.round(done / tasks.length * 100); ldn.textContent = pct; ldb.style.width = pct + '%'; }); });
+  Promise.all(tasks).then(function () {
+    pull.set(0); slice.set(0);
+    document.getElementById('loader').classList.add('done');
+    pull.rest(); slice.rest();
+    start();
+  });
+
+  function start() {
+    gsap.registerPlugin(ScrollTrigger);
+    var lenis = null;
+    if (!reduce) { lenis = new Lenis({ lerp: 0.09, smoothWheel: true }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(function (t) { lenis.raf(t * 1000); }); gsap.ticker.lagSmoothing(0); window.__lenis = lenis;
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) { a.addEventListener('click', function (e) { var t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { duration: 1.6 }); } }); }); }
+    // intro: title rises in
+    gsap.from('.h1 h1 .ln > span', { yPercent: 115, rotate: 3, duration: 1.4, ease: 'expo.out', stagger: 0.12, delay: 0.15 });
+    gsap.from('.h1 .kick, .cue, .chip, header', { opacity: 0, y: 20, duration: 1.2, ease: 'power3.out', delay: 0.5, stagger: 0.08 });
+    if (reduce) { window.heroP = 0.62; return; }
+    // hero: pinned, scroll drives the 3D scene + the 3 lines of text
+    var tl = gsap.timeline({ scrollTrigger: { trigger: '#hero', start: 'top top', end: '+=320%', pin: true, scrub: true, onUpdate: function (s) { window.heroP = s.progress; } } });
+    tl.to('.h1', { opacity: 0, y: -80, scale: .94, duration: .16, ease: 'power2.in' }, .02)
+      .to('.cue', { opacity: 0, duration: .05 }, 0)
+      .fromTo('.h2', { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: .12 }, .26).to('.h2', { opacity: 0, x: -60, duration: .1 }, .5)
+      .fromTo('.h3', { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: .12 }, .74).to({}, { duration: .14 });
+    // footage scrubbed by scroll (created in page order with the menu, so the pins stack correctly)
+    function seqPin(x) {
+      ScrollTrigger.create({ trigger: x[0], start: 'top top', end: '+=180%', pin: true, scrub: true, onUpdate: function (s) { x[1].set(s.progress); var m = document.querySelector(x[0] + ' .meter i'); if (m) m.style.width = (s.progress * 100) + '%'; } });
+      gsap.from(x[0] + ' .card', { scale: .86, opacity: 0, rotate: x[0] === '#pull' ? 3 : -3, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: x[0], start: 'top 70%' } });
+    }
+    seqPin(['#pull', pull]);
+    // menu: pinned, cards slide sideways
+    var track = document.getElementById('track');
+    gsap.to(track, { x: function () { return -(track.scrollWidth - innerWidth); }, ease: 'none', scrollTrigger: { trigger: '#menu', start: 'top top', end: function () { return '+=' + (track.scrollWidth - innerWidth); }, pin: true, scrub: 0.6, invalidateOnRefresh: true } });
+    seqPin(['#visit', slice]);
+    gsap.utils.toArray('.mcard').forEach(function (c, i) { gsap.from(c, { y: 120 + (i % 3) * 40, rotate: (i % 2 ? 4 : -4), opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: '#menu', start: 'top 60%' }, delay: Math.min(i, 4) * 0.08 }); });
+    // word reveals
+    gsap.utils.toArray('.reveal').forEach(function (el) { gsap.from(el.querySelectorAll('.w > span'), { yPercent: 110, rotate: 4, duration: 1.1, ease: 'expo.out', stagger: 0.06, scrollTrigger: { trigger: el, start: 'top 85%' } }); });
+    gsap.from('footer .word', { yPercent: 40, opacity: 0, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: 'footer', start: 'top 80%' } });
+    // cursor + magnetic buttons (mouse only)
+    if (matchMedia('(pointer: fine)').matches) {
+      var c1 = document.querySelector('.cur'), c2 = document.querySelector('.cur2');
+      var x1 = gsap.quickTo(c1, 'x', { duration: .1 }), y1 = gsap.quickTo(c1, 'y', { duration: .1 }), x2 = gsap.quickTo(c2, 'x', { duration: .45, ease: 'power3' }), y2 = gsap.quickTo(c2, 'y', { duration: .45, ease: 'power3' });
+      addEventListener('pointermove', function (e) { x1(e.clientX); y1(e.clientY); x2(e.clientX); y2(e.clientY); });
+      document.querySelectorAll('a, button, .mcard').forEach(function (el) { el.addEventListener('pointerenter', function () { c2.classList.add('big'); }); el.addEventListener('pointerleave', function () { c2.classList.remove('big'); }); });
+      document.querySelectorAll('.mag').forEach(function (el) {
+        el.addEventListener('pointermove', function (e) { var r = el.getBoundingClientRect(); gsap.to(el, { x: (e.clientX - r.left - r.width / 2) * .35, y: (e.clientY - r.top - r.height / 2) * .35, duration: .4, ease: 'power3' }); });
+        el.addEventListener('pointerleave', function () { gsap.to(el, { x: 0, y: 0, duration: .7, ease: 'elastic.out(1,.4)' }); });
+      });
+      document.querySelectorAll('.mcard').forEach(function (el) {
+        el.addEventListener('pointermove', function (e) { var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; el.style.transform = 'perspective(900px) rotateY(' + (x * 10) + 'deg) rotateX(' + (-y * 10) + 'deg)'; });
+        el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+      });
+    }
+    addEventListener('load', function () { ScrollTrigger.refresh(); });
+  }
 })();
 </script>
 
@@ -310,114 +304,132 @@
                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
 </script>
 <script type="module">
+// Photo-real 3D pizza: a real overhead photo mapped onto 3D slices cut along the photo's own cut lines,
+// with height from the photo (puffy crust, bubbly cheese), studio lighting and soft shadows.
+// Scroll: starts flat like a photo, tilts into 3D, slices part, one lifts toward you with stretching cheese.
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-// A real 3D pizza (8 slices, textured crust and cheese, toppings that drop on). Used twice on the page.
-function mountPizza(canvas, { interactive = false, toppings = null } = {}) {
-  let renderer;
-  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { canvas.style.display = 'none'; return; }
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const canvas = document.getElementById('gl');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch (e) { canvas.style.display = 'none'; window.__pizzaReady && window.__pizzaReady(); }
+if (renderer) {
+  const phone = innerWidth < 860;
+  renderer.setPixelRatio(Math.min(devicePixelRatio, phone ? 1.5 : 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0; renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   const scene = new THREE.Scene();
-  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.35;
-  const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50); camera.position.set(0, 4.7, 4.3); camera.lookAt(0, -0.15, 0);
-  scene.add(new THREE.HemisphereLight(0xfff0dc, 0x2a160a, 0.8));
-  const key = new THREE.DirectionalLight(0xfff0de, 2.6); key.position.set(3, 6, 3); scene.add(key);
-  const rim = new THREE.DirectionalLight(0xffa25a, 1.4); rim.position.set(-4, 2, -4); scene.add(rim);
-  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  function tex(draw, size = 512, srgb = true) { const c = document.createElement('canvas'); c.width = c.height = size; draw(c.getContext('2d'), size); const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; }
-  function blotch(g, n, s, colors, a0, a1, al) { for (let i = 0; i < n; i++) { g.globalAlpha = al * (0.4 + rnd() * 0.6); g.fillStyle = colors[(rnd() * colors.length) | 0]; g.beginPath(); g.ellipse(rnd() * s, rnd() * s, a0 + rnd() * (a1 - a0), a0 + rnd() * (a1 - a0), rnd() * 3, 0, 7); g.fill(); } g.globalAlpha = 1; }
-  const crustT = tex((g, s) => { g.fillStyle = '#d8a35d'; g.fillRect(0, 0, s, s); blotch(g, 900, s, ['#c98d45', '#e8bb75', '#b77a37'], 2, 12, .5); blotch(g, 90, s, ['#5a3416', '#3a200c', '#7a4a20'], 2, 10, .75); });
-  const cheeseT = tex((g, s) => { g.fillStyle = '#eebf5c'; g.fillRect(0, 0, s, s); blotch(g, 600, s, ['#f6d68a', '#e2a645', '#f9e2a0', '#e8b04f'], 4, 24, .6); blotch(g, 90, s, ['#b5341d', '#9c2a14'], 4, 14, .45); blotch(g, 260, s, ['#b8681f', '#8f4c14', '#d18a35', '#a65a1a'], 3, 13, .8); blotch(g, 120, s, ['#fff3cf'], 2, 6, .5); });
-  const bumpT = tex((g, s) => { g.fillStyle = '#808080'; g.fillRect(0, 0, s, s); blotch(g, 700, s, ['#bbbbbb', '#555555', '#dddddd'], 4, 20, .5); }, 512, false);
-  const sauceT = tex((g, s) => { g.fillStyle = '#a3260f'; g.fillRect(0, 0, s, s); blotch(g, 400, s, ['#c23a1c', '#7d1a08'], 3, 14, .5); });
-  const pepT = tex((g, s) => { const gr = g.createRadialGradient(s / 2, s / 2, s * .1, s / 2, s / 2, s / 2); gr.addColorStop(0, '#b62d1e'); gr.addColorStop(.85, '#8e1d12'); gr.addColorStop(1, '#4d0d06'); g.fillStyle = gr; g.fillRect(0, 0, s, s); blotch(g, 40, s, ['#f0b8a0', '#e39a80'], 3, 9, .7); }, 256);
-  pepT.wrapS = pepT.wrapT = THREE.ClampToEdgeWrapping;
-  const shadowT = tex((g, s) => { const gr = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2); gr.addColorStop(0, 'rgba(0,0,0,.55)'); gr.addColorStop(.6, 'rgba(0,0,0,.25)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, s, s); }, 128);
-  [crustT, cheeseT, bumpT, sauceT].forEach(t => t.repeat.set(0.45, 0.45));
-  const M = {
-    crust: new THREE.MeshStandardMaterial({ map: crustT, bumpMap: bumpT, bumpScale: 2, roughness: 0.85 }),
-    sauce: new THREE.MeshStandardMaterial({ map: sauceT, roughness: 0.45 }),
-    cheese: new THREE.MeshPhysicalMaterial({ map: cheeseT, bumpMap: bumpT, bumpScale: 3, roughness: 0.42, clearcoat: 0.35, clearcoatRoughness: 0.5 }),
-    pep: new THREE.MeshPhysicalMaterial({ map: pepT, roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.3 }), pepSide: new THREE.MeshStandardMaterial({ color: 0x6e140b, roughness: 0.5 }),
-    mush: new THREE.MeshStandardMaterial({ color: 0xcdb89c, roughness: 0.7 }), olive: new THREE.MeshStandardMaterial({ color: 0x161616, roughness: 0.25 }),
-    pepper: new THREE.MeshStandardMaterial({ color: 0x3c8c2c, roughness: 0.35 }), basil: new THREE.MeshStandardMaterial({ color: 0x2f6e29, roughness: 0.5, side: THREE.DoubleSide }),
-    onion: new THREE.MeshStandardMaterial({ color: 0xb35a8a, roughness: 0.4, transparent: true, opacity: 0.9 })
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.45;
+  const camera = new THREE.PerspectiveCamera(30, 1, 0.05, 60);
+  scene.add(new THREE.HemisphereLight(0xffeedd, 0x2a1508, 0.55));
+  const key = new THREE.DirectionalLight(0xfff1de, 2.6); key.position.set(2.5, 6, 3.5); key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3, near: 1, far: 15 }); key.shadow.radius = 6; key.shadow.bias = -0.0008; scene.add(key);
+  const rim = new THREE.SpotLight(0xffb070, 30, 14, 0.7, 0.6); rim.position.set(-3, 2.2, -3.5); scene.add(rim);
+  const fill = new THREE.PointLight(0xff8a4a, 4, 8); fill.position.set(2.5, 0.8, 2.5); scene.add(fill);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: 0.5 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = 'assets/pizza-top.jpg'; });
+  const tex = new THREE.Texture(img); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = renderer.capabilities.getMaxAnisotropy(); tex.needsUpdate = true;
+  // brightness of the photo -> height (cheese bubbles, toppings, crust)
+  const S = 256, hc = document.createElement('canvas'); hc.width = hc.height = S; const hx = hc.getContext('2d'); hx.filter = 'blur(1.2px)'; hx.drawImage(img, 0, 0, S, S);
+  const px = hx.getImageData(0, 0, S, S).data;
+  const lum = (u, v) => { const x = Math.min(S - 1, Math.max(0, Math.round(u * (S - 1)))), y = Math.min(S - 1, Math.max(0, Math.round((1 - v) * (S - 1)))), i = (y * S + x) * 4; return (px[i] * 0.3 + px[i + 1] * 0.59 + px[i + 2] * 0.11) / 255; };
+  const R = 1.5, TR = 0.489, BASE = 0.07; // TR = pizza radius in the photo (fraction of its width)
+  const uvOf = (x, z) => [0.5 + (x / R) * TR, 0.5 + (-z / R) * TR];
+  const height = (r, x, z) => {
+    const t = r / R, [u, v] = uvOf(x, z);
+    const crust = t > 0.83 ? 0.09 * Math.pow(Math.sin(Math.PI * Math.min(1, (t - 0.83) / 0.17)), 0.55) : 0;
+    const top = t < 0.86 ? 0.012 + lum(u, v) * 0.032 : lum(u, v) * 0.02;
+    return BASE + crust + top * (1 - Math.max(0, (t - 0.97) / 0.03));
   };
-  const R = 1.35, N = 8, TH = Math.PI * 2 / N, pizza = new THREE.Group(); scene.add(pizza);
-  const sh = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 4.4), new THREE.MeshBasicMaterial({ map: shadowT, transparent: true, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.y = -0.08; pizza.add(sh);
-  const wedge = (r, a0, a1) => { const s = new THREE.Shape(); s.moveTo(0, 0); s.absarc(0, 0, r, a0, a1, false); s.lineTo(0, 0); return s; };
-  const flat = g => { g.rotateX(-Math.PI / 2); return g; };
-  const slices = [];
-  for (let i = 0; i < N; i++) {
-    const a0 = i * TH, a1 = a0 + TH, mid = a0 + TH / 2, s = new THREE.Group();
-    s.userData = { dir: new THREE.Vector3(Math.cos(mid), 0, -Math.sin(mid)), p: 0 };
-    s.add(new THREE.Mesh(flat(new THREE.ExtrudeGeometry(wedge(R * 0.97, a0, a1), { depth: 0.07, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2, curveSegments: 20 })), M.crust));
-    const sa = new THREE.Mesh(flat(new THREE.ExtrudeGeometry(wedge(R * 0.9, a0, a1), { depth: 0.012, bevelEnabled: false, curveSegments: 20 })), M.sauce); sa.position.y = 0.09; s.add(sa);
-    const ch = new THREE.Mesh(flat(new THREE.ExtrudeGeometry(wedge(R * 0.86, a0, a1), { depth: 0.022, bevelEnabled: true, bevelThickness: 0.012, bevelSize: 0.02, bevelSegments: 2, curveSegments: 20 })), M.cheese); ch.position.y = 0.1; s.add(ch);
-    const rg = new THREE.TorusGeometry(R * 0.93, 0.115, 14, 22, TH); rg.rotateZ(a0); rg.rotateX(-Math.PI / 2); rg.scale(1, 0.85, 1); const rm = new THREE.Mesh(rg, M.crust); rm.position.y = 0.09; s.add(rm);
-    for (const a of [a0, a1]) { const cap = new THREE.Mesh(new THREE.SphereGeometry(0.115, 12, 8), M.crust); cap.scale.y = 0.85; cap.position.set(Math.cos(a) * R * 0.93, 0.09, -Math.sin(a) * R * 0.93); s.add(cap); }
-    pizza.add(s); slices.push(s);
+  // cut angles measured on the photo (degrees, math direction: 0 = right, 90 = up in the photo)
+  const CUTS = [-176.3, -125.0, -83.8, -35.2, 16.8, 43.3, 104.0, 147.8].map(d => d * Math.PI / 180);
+  const LIFT = 2; // slice between -83.8 and -35.2
+  const crossTex = (() => { const c = document.createElement('canvas'); c.width = 8; c.height = 128; const g = c.getContext('2d'); const gr = g.createLinearGradient(0, 128, 0, 0);
+    gr.addColorStop(0, '#5a3418'); gr.addColorStop(0.08, '#c8975f'); gr.addColorStop(0.48, '#e7c48c'); gr.addColorStop(0.55, '#b5321e'); gr.addColorStop(0.62, '#f2d58f'); gr.addColorStop(1, '#f6e2a8');
+    g.fillStyle = gr; g.fillRect(0, 0, 8, 128); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  const topM = new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.5, clearcoat: 0.25, clearcoatRoughness: 0.6, bumpMap: tex, bumpScale: 1.2 });
+  const cutM = new THREE.MeshStandardMaterial({ map: crossTex, roughness: 0.75 });
+  const botM = new THREE.MeshStandardMaterial({ color: 0x6b4426, roughness: 0.95, side: THREE.DoubleSide });
+  const pizza = new THREE.Group(); scene.add(pizza);
+  const RS = phone ? 26 : 38, AS = phone ? 12 : 18, slices = [];
+  for (let s = 0; s < CUTS.length; s++) {
+    const a0 = CUTS[s], a1 = s === CUTS.length - 1 ? CUTS[0] + Math.PI * 2 : CUTS[s + 1], mid = (a0 + a1) / 2;
+    const P = [], U = [], I = [], grid = [];
+    for (let j = 0; j <= RS; j++) { grid.push([]); for (let k = 0; k <= AS; k++) { const r = R * j / RS, a = a0 + (a1 - a0) * k / AS, x = Math.cos(a) * r, z = -Math.sin(a) * r; grid[j].push(P.length / 3); P.push(x, height(r, x, z), z); U.push(...uvOf(x, z)); } }
+    for (let j = 0; j < RS; j++) for (let k = 0; k < AS; k++) { const a = grid[j][k], b = grid[j + 1][k], c = grid[j + 1][k + 1], d = grid[j][k + 1]; I.push(a, b, d, b, c, d); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); g.setIndex(I); g.computeVertexNormals();
+    const group = new THREE.Group(), topMesh = new THREE.Mesh(g, topM); topMesh.castShadow = true; topMesh.receiveShadow = true; group.add(topMesh);
+    // walls: two cut faces + the outer crust edge + bottom
+    const wall = (pts) => { const p = [], u = [], idx = []; pts.forEach(([x, z, h], i) => { p.push(x, 0, z, x, h, z); u.push(i / (pts.length - 1), 0, i / (pts.length - 1), h / 0.2); if (i) { const o = (i - 1) * 2; idx.push(o, o + 2, o + 1, o + 1, o + 2, o + 3); } }); const wg = new THREE.BufferGeometry(); wg.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); wg.setAttribute('uv', new THREE.Float32BufferAttribute(u, 2)); wg.setIndex(idx); wg.computeVertexNormals(); const m = new THREE.Mesh(wg, cutM); m.material.side = THREE.DoubleSide; m.castShadow = true; return m; };
+    for (const a of [a0, a1]) { const pts = []; for (let j = 0; j <= RS; j++) { const r = R * j / RS, x = Math.cos(a) * r, z = -Math.sin(a) * r; pts.push([x, z, height(r, x, z)]); } group.add(wall(pts)); }
+    { const pts = []; for (let k = 0; k <= AS; k++) { const a = a0 + (a1 - a0) * k / AS, x = Math.cos(a) * R, z = -Math.sin(a) * R; pts.push([x, z, height(R * 0.999, x, z)]); } group.add(wall(pts)); }
+    const bs = new THREE.Shape(); bs.moveTo(0, 0); bs.absarc(0, 0, R, a0, a1, false); bs.lineTo(0, 0); const bg = new THREE.ShapeGeometry(bs, 24); bg.rotateX(Math.PI / 2); bg.scale(1, 1, -1); const bm = new THREE.Mesh(bg, botM); bm.position.y = 0.001; group.add(bm);
+    group.userData = { dir: new THREE.Vector3(Math.cos(mid), 0, -Math.sin(mid)), axis: new THREE.Vector3(Math.sin(mid), 0, Math.cos(mid)), a0, a1 };
+    pizza.add(group); slices.push(group);
   }
-  const placed = [];
-  function spot(gap, maxR) { for (let k = 0; k < 60; k++) { const r = Math.sqrt(rnd()) * maxR, a = rnd() * Math.PI * 2, x = Math.cos(a) * r, z = -Math.sin(a) * r, sl = Math.floor(a / TH) % N, inner = a - sl * TH; if (r < 0.12 || Math.min(inner, TH - inner) * r < 0.06) continue; if (placed.every(p => Math.hypot(p[0] - x, p[1] - z) > gap)) { placed.push([x, z]); return { x, z, sl }; } } return null; }
-  const leaf = (() => { const s = new THREE.Shape(); s.moveTo(0, 0); s.quadraticCurveTo(0.09, 0.08, 0, 0.24); s.quadraticCurveTo(-0.09, 0.08, 0, 0); const g = new THREE.ExtrudeGeometry(s, { depth: 0.006, bevelEnabled: false }); g.translate(0, -0.12, 0); g.rotateX(-Math.PI / 2); return g; })();
-  const mushG = (() => { const s = new THREE.Shape(); s.moveTo(-0.03, -0.1); s.lineTo(-0.035, 0); s.absarc(0, 0.01, 0.1, Math.PI, 0, true); s.lineTo(0.035, 0); s.lineTo(0.03, -0.1); s.lineTo(-0.03, -0.1); const g = new THREE.ExtrudeGeometry(s, { depth: 0.016, bevelEnabled: true, bevelThickness: 0.005, bevelSize: 0.005, bevelSegments: 1 }); g.rotateX(-Math.PI / 2); return g; })();
-  const torus = (r, t, arc) => { const g = new THREE.TorusGeometry(r, t, 8, 20, arc); g.rotateX(Math.PI / 2); return g; };
-  const KINDS = {
-    pepperoni: { n: 12, gap: 0.3, make: () => new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.13, 0.03, 32), [M.pepSide, M.pep, M.pepSide]), h: 0.02 },
-    mushroom: { n: 10, gap: 0.2, make: () => new THREE.Mesh(mushG, M.mush), h: 0.012 },
-    olive: { n: 14, gap: 0.14, make: () => new THREE.Mesh(torus(0.045, 0.022, Math.PI * 2), M.olive), h: 0.02 },
-    pepper: { n: 10, gap: 0.16, make: () => new THREE.Mesh(torus(0.075, 0.016, Math.PI * 1.3), M.pepper), h: 0.018 },
-    basil: { n: 7, gap: 0.2, make: () => new THREE.Mesh(leaf, M.basil), h: 0.03 },
-    onion: { n: 9, gap: 0.16, make: () => new THREE.Mesh(torus(0.09, 0.01, Math.PI * 1.1), M.onion), h: 0.022 }
-  };
-  const tops = [];
-  for (const [kind, k] of Object.entries(KINDS)) for (let i = 0; i < k.n; i++) {
-    const p = spot(k.gap, R * 0.78); if (!p) continue;
-    const m = k.make(); m.position.set(p.x, 0.142 + k.h, p.z); m.rotation.y = rnd() * 6.3;
-    m.userData = { kind, y: 0.142 + k.h, delay: rnd() * 0.35, t0: -9, target: 0 }; m.scale.setScalar(0.0001); m.visible = false;
-    slices[p.sl].add(m); tops.push(m);
-  }
-  let clock = 0;
-  function sync(instant) { const on = toppings || window.pizzaTops || {}; for (const m of tops) { const w = on[m.userData.kind] ? 1 : 0; if (m.userData.target !== w) { m.userData.target = w; m.userData.t0 = instant ? -9 : clock + m.userData.delay; } } }
-  sync(true);
-  let sizeS = 1, sizeT = 1;
-  if (interactive) { document.addEventListener('toppings', () => sync(false)); document.addEventListener('size', e => { sizeT = { 12: 0.88, 14: 1, 18: 1.12 }[e.detail] || 1; }); }
-  let spin = 0, vel = 0.25, drag = false, lx = 0, mx = 0, my = 0, hover = false, visible = false;
-  addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; if (drag) { vel = (e.clientX - lx) * 0.25; spin += (e.clientX - lx) * 0.012; lx = e.clientX; } });
-  if (interactive) {
-    canvas.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; canvas.style.cursor = 'grabbing'; });
-    addEventListener('pointerup', () => { drag = false; canvas.style.cursor = ''; });
-    canvas.addEventListener('pointerenter', () => hover = true); canvas.addEventListener('pointerleave', () => hover = false);
-  }
-  new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { rootMargin: '150px' }).observe(canvas);
-  function fit() { const w = canvas.clientWidth, h = canvas.clientHeight; if (w && canvas.width !== Math.round(w * renderer.getPixelRatio())) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); } }
-  let last = performance.now() / 1000;
-  const up = new THREE.Vector3(0, 1, 0), v = new THREE.Vector3();
+  // cheese strands between the lifted slice and the pizza
+  const cheeseM = new THREE.MeshPhysicalMaterial({ color: 0xf7e2a2, emissive: 0x6b4d18, emissiveIntensity: 0.55, roughness: 0.32, sheen: 1, sheenColor: new THREE.Color(0xfff2c4), clearcoat: 0.4 });
+  const strands = []; for (let i = 0; i < 14; i++) { const m = new THREE.Mesh(new THREE.BufferGeometry(), cheeseM); m.castShadow = true; scene.add(m); strands.push({ m, f: 0.12 + ((i * 37) % 70) / 100, side: i % 3 === 2 ? 2 : i % 2, w: 0.005 + ((i * 13) % 9) * 0.0012, sag: 0.25 + ((i * 7) % 5) * 0.06, off: ((i * 29) % 10) / 10 }); }
+  // embers / flour drifting in the light
+  const EN = 120, ep = new Float32Array(EN * 3), ev = []; let sd = 3; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < EN; i++) { ep[i * 3] = (rnd() - .5) * 8; ep[i * 3 + 1] = rnd() * 4; ep[i * 3 + 2] = (rnd() - .5) * 8; ev.push(0.05 + rnd() * 0.15); }
+  const eg = new THREE.BufferGeometry(); eg.setAttribute('position', new THREE.BufferAttribute(ep, 3));
+  const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d'); const gr = g.createRadialGradient(16, 16, 0, 16, 16, 16); gr.addColorStop(0, 'rgba(255,210,150,1)'); gr.addColorStop(1, 'rgba(255,160,80,0)'); g.fillStyle = gr; g.fillRect(0, 0, 32, 32); return new THREE.CanvasTexture(c); })();
+  scene.add(new THREE.Points(eg, new THREE.PointsMaterial({ map: dot, size: 0.035, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })));
+
+  // camera keyframes over scroll progress
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const KEYS = [
+    { p: 0.00, pos: V(0, 7.4, 0.02), look: V(0, 0, 0), spin: 0.9 },
+    { p: 0.30, pos: V(-0.6, 3.5, 5.1), look: V(-1.15, 0.1, 0.2), spin: 0.25 },
+    { p: 0.55, pos: V(1.6, 2.6, 4.5), look: V(0.1, 0.35, 0.7), spin: 0 },
+    { p: 0.80, pos: V(3.6, 1.7, 3.5), look: V(0.25, 0.6, 0.6), spin: 0 },
+    { p: 1.00, pos: V(3.3, 1.55, 3.2), look: V(0.2, 0.7, 0.7), spin: 0 }
+  ];
+  if (phone) KEYS.forEach((k, i) => { k.pos = k.pos.clone(); k.pos.y *= 1.2; k.pos.z *= 1.3; k.pos.x *= 0.4; k.look = k.look.clone(); k.look.x *= 0.15; if (i === 0) k.look.z -= 0.75; else k.look.y += i >= 3 ? 0.3 : 0.7; });
+  const ease = t => t * t * (3 - 2 * t), clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), sm = (a, b, v) => ease(clamp((v - a) / (b - a)));
+  function at(p) { let i = 0; while (i < KEYS.length - 2 && p > KEYS[i + 1].p) i++; const A = KEYS[i], B = KEYS[i + 1], t = ease(clamp((p - A.p) / (B.p - A.p))); return { pos: A.pos.clone().lerp(B.pos, t), look: A.look.clone().lerp(B.look, t), spin: A.spin + (B.spin - A.spin) * t }; }
+  const BASE_ROT = -0.532; // turns the lifting slice to face the camera
+  const cur = at(0); let mx = 0, my = 0, smP = 0, clock = 0, last = performance.now() / 1000;
+  addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+  function fit() { const w = canvas.clientWidth, h = canvas.clientHeight; if (canvas.width !== Math.round(w * renderer.getPixelRatio())) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w / h < 0.8 ? 46 : 30; camera.updateProjectionMatrix(); } }
+  let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(canvas);
+  const tmpA = new THREE.Vector3(), tmpB = new THREE.Vector3();
   function frame() {
-    const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;
+    const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now; clock += dt;
     if (visible) {
-      clock += dt; fit();
-      if (!drag) { vel += (0.25 - vel) * (1 - Math.pow(0.3, dt)); spin += vel * dt * (reduce ? 0.2 : 1); }
-      sizeS += (sizeT - sizeS) * (1 - Math.pow(0.01, dt));
-      pizza.rotation.set(my * 0.2, spin + mx * 0.3, 0); pizza.scale.setScalar(sizeS); pizza.position.y = Math.sin(clock * 1.3) * 0.04;
-      let pick = 0, best = -9;
-      slices.forEach((s, i) => { v.copy(s.userData.dir).applyAxisAngle(up, pizza.rotation.y); if (v.z > best) { best = v.z; pick = i; } });
-      slices.forEach((s, i) => { const want = interactive && hover && !drag && i === pick ? 1 : 0; s.userData.p += (want - s.userData.p) * (1 - Math.pow(0.02, dt)); s.position.copy(s.userData.dir).multiplyScalar(0.006 + s.userData.p * 0.45); s.position.y = s.userData.p * 0.2; });
-      for (const m of tops) { const u = m.userData, t = Math.max(0, Math.min(1, (clock - u.t0) / 0.55));
-        if (u.target) { const e = 1 - Math.pow(1 - t, 3), b = t < 1 ? Math.abs(Math.sin(t * Math.PI * 1.5)) * (1 - t) * 0.06 : 0; m.visible = true; m.scale.setScalar(Math.max(0.0001, Math.min(1, t * 2.2))); m.position.y = u.y + (1 - e) * 0.9 + b; }
-        else { const s = 1 - t; m.scale.setScalar(Math.max(0.0001, s)); m.visible = s > 0.01; m.position.y = u.y; } }
+      fit();
+      const p = window.heroP || 0; smP += (p - smP) * (1 - Math.pow(0.0008, dt));
+      const k = at(smP); cur.pos.lerp(k.pos, 1 - Math.pow(0.002, dt)); cur.look.lerp(k.look, 1 - Math.pow(0.002, dt));
+      camera.position.copy(cur.pos).add(V(mx * 0.25, -my * 0.15, 0)); camera.lookAt(cur.look);
+      pizza.rotation.y = BASE_ROT + k.spin + Math.sin(clock * 0.3) * 0.02;
+      const part = sm(0.32, 0.55, smP), lift = sm(0.5, 0.92, smP);
+      slices.forEach((s, i) => {
+        const u = s.userData, me = i === LIFT;
+        s.position.copy(u.dir).multiplyScalar(0.004 + part * 0.05 + (me ? lift * 0.85 : 0)); s.position.y = me ? lift * 0.85 + Math.sin(clock * 1.6) * 0.015 * lift : 0;
+        s.quaternion.setFromAxisAngle(u.axis, me ? -lift * 0.5 : 0);
+      });
+      // strands: from points on the lifted slice's cut edges back to where they were
+      const L = slices[LIFT], lu = L.userData; L.updateMatrixWorld(); pizza.updateMatrixWorld();
+      strands.forEach(st => {
+        st.m.visible = lift > 0.02; if (!st.m.visible) return;
+        // side 0/1: along the two cut edges; side 2: from the underside near the tip
+        const a = st.side === 2 ? lu.a0 + (lu.a1 - lu.a0) * (0.2 + st.off * 0.6) : st.side ? lu.a1 - 0.025 : lu.a0 + 0.025, r = R * (st.side === 2 ? 0.08 + st.off * 0.25 : st.f), x = Math.cos(a) * r, z = -Math.sin(a) * r, y = height(r, x, z) - (st.side === 2 ? 0.05 : 0.01);
+        tmpA.set(x, y, z).applyMatrix4(L.matrixWorld); tmpB.set(x, y * 0.9, z).applyMatrix4(pizza.matrixWorld);
+        const d = tmpA.distanceTo(tmpB), c1 = tmpA.clone().lerp(tmpB, 0.3), c2 = tmpA.clone().lerp(tmpB, 0.7); c1.y -= d * st.sag * 0.6; c2.y -= d * st.sag * 0.35;
+        const curve = new THREE.CubicBezierCurve3(tmpA.clone(), c1, c2, tmpB.clone());
+        st.m.visible = lift > 0.02 && lift < 0.995 - st.off * 0.15;
+        st.m.geometry.dispose(); st.m.geometry = new THREE.TubeGeometry(curve, 24, Math.max(0.0025, st.w * (1.25 - lift * 0.75)), 6, false);
+      });
+      const pa = eg.attributes.position.array; for (let i = 0; i < EN; i++) { pa[i * 3 + 1] += ev[i] * dt; pa[i * 3] += Math.sin(clock * 0.7 + i) * 0.001; if (pa[i * 3 + 1] > 4) pa[i * 3 + 1] = 0; } eg.attributes.position.needsUpdate = true;
       renderer.render(scene, camera);
     }
     requestAnimationFrame(frame);
   }
+  fit(); renderer.render(scene, camera);
+  window.__pizzaReady && window.__pizzaReady();
   requestAnimationFrame(frame);
 }
-mountPizza(document.getElementById('pz-about'), { toppings: { pepperoni: 1, basil: 1, mushroom: 1 } });
-mountPizza(document.getElementById('pz-build'), { interactive: true });
 </script>
 </body>
 </html>
